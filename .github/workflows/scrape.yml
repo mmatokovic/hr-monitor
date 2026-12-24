@@ -31,6 +31,7 @@ jobs:
     permissions:
       contents: write
     outputs:
+      artifact: github-pages-${{ github.run_attempt }}
       publish: ${{ steps.commit.outputs.changed == 'true' || github.event_name != 'schedule' }}
     steps:
       - uses: actions/checkout@v4
@@ -77,6 +78,8 @@ jobs:
           cp web/* _site/
           cp data/*.json _site/data/
       - uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-${{ github.run_attempt }}
         if: vars.ENABLE_PAGES == 'true' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
       - name: Report failed sources
         if: steps.scrape.outcome == 'failure'
@@ -95,3 +98,5 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+        with:
+          artifact_name: ${{ needs.collect.outputs.artifact }}

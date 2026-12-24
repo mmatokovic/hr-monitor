@@ -122,11 +122,12 @@ def update(name, settings, directory, dry_run=False):
         # Keep the old snapshot so the next successful run can detect missed events.
         LOG.exception("%s failed", name)
         if topic and not dry_run:
+            source = exc.source if isinstance(exc, letovi.FeedError) else name
             try:
                 notify(
                     name,
                     topic,
-                    f"Provjera nije uspjela ({type(exc).__name__}). "
+                    f"{source}: provjera nije uspjela ({type(exc).__name__}). "
                     "https://github.com/mmatokovic/hr-monitor/actions",
                     error=True,
                 )

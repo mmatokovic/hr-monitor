@@ -40,6 +40,20 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(rows[1]["status"], "Paket sa smještajem")
         self.assertEqual(rows[0]["date"], "2026-12-24")
 
+    @patch.dict(letovi.FEEDS, {"Example": "https://example.org/feed/"}, clear=True)
+    @patch.object(letovi, "request")
+    def test_bad_rss_falls_back_to_wordpress(self, request):
+        row = {"title": {"rendered": "Let iz Zagreba za Oslo &amp; povratak"},
+               "link": URL, "date_gmt": "2026-12-23T23:30:00"}
+        request.side_effect = [b"<html></body>", json.dumps([row]).encode()]
+        offers = list(letovi.collect(CONFIG["letovi"]))
+        self.assertEqual(len(offers), 1)
+        self.assertEqual(offers[0]["date"], "2026-12-24")
+        self.assertIn("& povratak", offers[0]["title"])
+        request.side_effect = [b"<html></body>", b"<html>"]
+        with self.assertRaisesRegex(letovi.FeedError, "Example"):
+            list(letovi.collect(CONFIG["letovi"]))
+
     def test_traffic(self):
         road = {
             "street": "Ilica",
