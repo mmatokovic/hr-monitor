@@ -1,6 +1,6 @@
 {
   "name": "Carinske prodaje",
-  "changed": "2026-12-24T10:03:29+01:00",
+  "changed": "2026-12-24T10:19:57+01:00",
   "items": [
     {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-17-28-12-2028/21064",
@@ -484,6 +484,15 @@
       "source": "PCU Zagreb",
       "title": "Javni poziv - Prikupljanje pisanih ponuda za „RAZNA ROBA“ Područnog carinskog ureda Zagreb, 18. – 28.12.2026.",
       "url": "https://carina.gov.hr/javni-poziv-prikupljanje-pisanih-ponuda-za-razna-roba-podrucnog-carinskog-ureda-zagreb-18-28-12-2026/21113",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-prikupljanje-pisanih-ponuda-za-dijelove-garaznih-vrata-pcu-zagreb-18-28-12-2026/21111",
+      "source": "PCU Zagreb",
+      "title": "Javni poziv - Prikupljanje pisanih ponuda za „DIJELOVE GARAŽNIH VRATA“ PCU Zagreb, 18. – 28. 12. 2026.",
+      "url": "https://carina.gov.hr/javni-poziv-prikupljanje-pisanih-ponuda-za-dijelove-garaznih-vrata-pcu-zagreb-18-28-12-2026/21111",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""

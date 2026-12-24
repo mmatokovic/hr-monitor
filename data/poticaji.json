@@ -1,6 +1,6 @@
 {
   "name": "Državni poticaji",
-  "changed": "2026-12-24T09:48:36+01:00",
+  "changed": "2026-12-24T10:19:50+01:00",
   "items": [
     {
       "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=279",
@@ -9,6 +9,15 @@
       "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=279",
       "status": "privremeno zatvoren",
       "date": "2026-12-17",
+      "detail": ""
+    },
+    {
+      "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=278",
+      "source": "FZOEU",
+      "title": "Javni poziv za neposredno financiranje projekata „Kontrola populacija prioritetnih invazivnih stranih vrsta“ (JP ZO 5/2026).",
+      "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=278",
+      "status": "otvoren",
+      "date": "2026-12-03",
       "detail": ""
     },
     {
