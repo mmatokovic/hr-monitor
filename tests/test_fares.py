@@ -23,6 +23,13 @@ def offer(**fields):
 
 
 class FareTests(unittest.TestCase):
+    def test_configurable_price_ceiling(self):
+        settings = {**SETTINGS, "max_eur": 100}
+        exact = fares.fare({**ROW, "price": 100}, "ZAG", TODAY, settings)
+        above = fares.fare({**ROW, "price": 100.01}, "ZAG", TODAY, settings)
+        self.assertEqual(exact["price_eur"], 100)
+        self.assertIsNone(above)
+
     def test_round_trip(self):
         record = offer()
         self.assertEqual(record["price_eur"], 60)

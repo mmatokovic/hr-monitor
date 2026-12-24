@@ -15,7 +15,7 @@
 
 Za iznose u eurima dodaj [Actions secret](https://github.com/mmatokovic/hr-monitor/settings/secrets/actions/new) `TRAVELPAYOUTS_TOKEN` iz [Travelpayouts profila](https://app.travelpayouts.com/). Na platformi poveži program Aviasales. Zatim odaberi **Run workflow → letovi** ili pričekaj sljedeću provjeru. Ključ se šalje samo API-ju u zaglavlju. Bez ključa ostaju dostupni RSS izvori.
 
-- [Aviasales Data API](https://support.travelpayouts.com/hc/en-us/articles/203956163-Aviasales-Data-API) daje okvirne cijene iz ranijih pretraga. Pokrivenost ovisi o tržištu i prometu na ruti. Za polaske iz ZAG, ZAD i SPU tražimo povratne karte bez presjedanja u oba smjera, do 60 € i 2–7 noći. Polazak mora biti od sutra do šest mjeseci unaprijed. Pragovi su u odjeljku `letovi.fares`.
+- [Aviasales Data API](https://support.travelpayouts.com/hc/en-us/articles/203956163-Aviasales-Data-API) daje okvirne cijene iz ranijih pretraga. Pokrivenost ovisi o tržištu i prometu na ruti. Za polaske iz ZAG, ZAD i SPU tražimo povratne karte bez presjedanja u oba smjera, do 100 € po osobi i 2–7 noći. Polazak mora biti od sutra do šest mjeseci unaprijed. Pragovi su u odjeljku `letovi.fares`.
 - Za isti par aerodroma i datume spremamo najnižu pronađenu cijenu. Usporedba s prethodnom snimkom prijavljuje nove ponude i padove cijena. Poveznica otvara pretragu za jednu osobu. Prije kupnje provjeri konačnu cijenu i dostupnost.
 - Kad izvor nije dostupan, monitor zapisuje upozorenje u Actions i zadržava zadnje poznate ponude tog izvora. Ostali izvori i dalje rade. Datum uz ponudu Aviasalesa je datum polaska. Pragovi za aviokarte ne primjenjuju se na objave s portala.
 
