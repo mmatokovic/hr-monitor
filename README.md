@@ -6,22 +6,19 @@
 
 | Monitor | Što prati | Planirana provjera |
 | --- | --- | --- |
-| [Letovi](data/letovi.json) | [Putujmo jeftino](https://putujmojeftino.com/feed/) i [Putoholičari](https://putoholicari.net.hr/feed/), polasci iz Zagreba, Zadra i Splita | Svaka 4 sata |
+| [Letovi](data/letovi.json) | [Putujmo jeftino](https://putujmojeftino.com/wp-json/wp/v2/posts?per_page=36&_fields=title,link,date_gmt) i [Putoholičari](https://putoholicari.net.hr/wp-json/wp/v2/posts?per_page=10&_fields=title,link,date_gmt), polasci iz Zagreba, Zadra i Splita | Svaka 4 sata |
 | [Državni poticaji](data/poticaji.json) | [FZOEU](https://www.fzoeu.hr/hr/nacionalni-javni-pozivi-i-natjecaji/1367) i [mjere HZZ-a](https://mjere.hzz.hr/), uključujući promjene statusa poziva Fonda | Svaka 2 sata |
 | [Promet](data/promet.json) | [Grad Zagreb, zatvaranja prometnica](https://data.zagreb.hr/hr/dataset/prometnice), početak, očekivani kraj i lokacija | Svakih 30 minuta |
 | [Carinske prodaje](data/carina.json) | [Carinska uprava](https://carina.gov.hr/pristup-informacijama/nabava-prodaje-i-oglasi/javna-prodaja/2735), PCU Zagreb, Rijeka, Osijek i Split te usmene javne dražbe | Svakih 6 sati |
 
-## Povratne karte
+## Letovi bez registracije
 
-Za iznose u eurima dodaj [Actions secret](https://github.com/mmatokovic/hr-monitor/settings/secrets/actions/new) `TRAVELPAYOUTS_TOKEN` iz [Travelpayouts profila](https://app.travelpayouts.com/). Na platformi poveži program Aviasales. Zatim odaberi **Run workflow → letovi** ili pričekaj sljedeću provjeru. Ključ se šalje samo API-ju u zaglavlju. Bez ključa ostaju dostupni RSS izvori.
+Monitor čita javni WordPress REST API dvaju portala. Ako API ne odgovori ispravno, koristi RSS tog portala. Ako ni RSS ne uspije, zadržava zadnje poznate objave tog izvora i prijavljuje upozorenje u Actions.
 
-- [Aviasales Data API](https://support.travelpayouts.com/hc/en-us/articles/203956163-Aviasales-Data-API) daje okvirne cijene iz ranijih pretraga. Pokrivenost ovisi o tržištu i prometu na ruti. Za polaske iz ZAG, ZAD i SPU tražimo povratne karte bez presjedanja u oba smjera, do 100 € po osobi i 2–7 noći. Polazak mora biti od sutra do šest mjeseci unaprijed. Pragovi su u odjeljku `letovi.fares`.
-- Za isti par aerodroma i datume spremamo najnižu pronađenu cijenu. Usporedba s prethodnom snimkom prijavljuje nove ponude i padove cijena. Poveznica otvara pretragu za jednu osobu. Prije kupnje provjeri konačnu cijenu i dostupnost.
-- Kad izvor nije dostupan, monitor zapisuje upozorenje u Actions i zadržava zadnje poznate ponude tog izvora. Ostali izvori i dalje rade. Datum uz ponudu Aviasalesa je datum polaska. Pragovi za aviokarte ne primjenjuju se na objave s portala.
+Polazište, vrsta ponude i cijena prepoznaju se iz naslova. Oznaka do 100 € vrijedi za najave povratnih karata s jednim navedenim iznosom i bez naznake smještaja. Iznos u `highlight_eur` možeš promijeniti. Druge objave ostaju vidljive. Datum je datum objave. Cijenu, prtljagu, rokove i dostupnost provjeri na izvoru.
 
 ## Kako čitati podatke
 
-- Dodatne putne ponude preuzimaju se iz RSS naslova. Prepoznavanje polazišta i paketa sa smještajem ovisi o naslovu. Datum označava objavu. Provjeri cijenu, putnike, prtljagu i dostupnost na izvoru.
 - Poticaji obuhvaćaju dva izvora. HZZ prikazuje mjere i kad prijave nisu otvorene. Kod Fonda datum označava otvaranje. Za prodaje provjeri krajnji rok i uvjete u službenom pozivu.
 - Zatvaranja su snimke dostupnih podataka u lokalnom vremenu. Nestanak s popisa nije potvrda prohodnosti. Izvor je Grad Zagreb, [Otvorena dozvola](https://data.gov.hr/otvorena-dozvola). Koordinate vode na OpenStreetMap.
 - Početna snimka ne šalje obavijesti. Sljedeće provjere prijavljuju nove i izmijenjene zapise te uklanjanje prometnih ograničenja s popisa. Povratak prethodno uklonjene objave može proizvesti novu obavijest. Brojevi na sučelju označavaju zapise u izvoru. Vrijeme zadnje promjene ne mijenja se kad nema razlika.

@@ -3,12 +3,7 @@ label = "Letovi"
 topic = "NTFY_LETOVI"
 schedule = "25 */4 * * *"
 origins = ["Zagreb", "Zadar", "Split"]
-
-[letovi.fares]
-max_eur = 100
-min_nights = 2
-max_nights = 7
-months = 6
+highlight_eur = 100
 
 [poticaji]
 label = "Državni poticaji"

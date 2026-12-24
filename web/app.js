@@ -1,7 +1,7 @@
 const $ = s => document.querySelector(s);
 const [source, statusFilter] = document.querySelectorAll('select');
 const notes = {
-  letovi: 'Zagreb, Zadar i Split · Kod Aviasalesa je prikazan datum polaska i okvirna cijena povratne karte. Kod drugih izvora prikazan je datum objave, a cijena može uključivati smještaj. Provjeri dostupnost na izvoru.',
+  letovi: 'Ponude iz Zagreba, Zadra i Splita. Datum označava objavu. Cijene su iz naslova i mogu uključivati smještaj. Provjeri dostupnost na izvoru.',
   poticaji: 'Pozivi FZOEU-a i mjere HZZ-a. Prikaz uključuje zatvorene pozive.',
   promet: 'Zatvaranja prometnica u Zagrebu. Poveznice otvaraju kartu. Vrijeme je lokalno, a podaci nisu ažurirani u stvarnom vremenu.',
   carina: 'Javne prodaje Carinske uprave. Rok i uvjete provjeri u pojedinom pozivu.'
@@ -19,7 +19,6 @@ function render(){
   const rows=d.items.filter(i=>(!source.value||source.value===i.source)&&
     (!statusFilter.value||statusFilter.value===i.status)&&
     terms.every(t=>fold([i.source,i.title,i.status,i.detail].join(' ')).includes(t)));
-  if(selected==='letovi') rows.sort((a,b)=>(a.price_eur??Infinity)-(b.price_eur??Infinity));
   $('[role=status]').textContent=rows.length+' rezultata · Zadnja promjena '+date(d.changed);
   for(const i of rows){
     const row=el('article',''), body=el('div',''), link=el('a',i.title+' ↗'), badge=el('span',i.status);

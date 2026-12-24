@@ -13,7 +13,7 @@ MAX_BYTES = 8_000_000
 
 class SafeRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, *args):
-        if req.get_method() == "POST" or req.has_header("X-access-token"):
+        if req.get_method() == "POST":
             return None
         return super().redirect_request(req, *args)
 

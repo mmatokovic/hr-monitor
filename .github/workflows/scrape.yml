@@ -49,7 +49,6 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           SELECTED: ${{ inputs.monitor }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
           NTFY_LETOVI: ${{ secrets.NTFY_LETOVI }}
           NTFY_POTICAJI: ${{ secrets.NTFY_POTICAJI }}
           NTFY_PROMET: ${{ secrets.NTFY_PROMET }}

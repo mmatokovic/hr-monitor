@@ -15,8 +15,11 @@ CONFIG = tomllib.loads(Path("config/monitors.toml").read_text())
 URL = "https://example.org/a"
 
 
-@patch.dict(os.environ, {"TRAVELPAYOUTS_TOKEN": ""})
 class SourceTests(unittest.TestCase):
+    def setUp(self):
+        # Keep simulated source outages out of the Actions annotations.
+        self.enterContext(patch("hr_monitor.scrapers.letovi.print"))
+
     def test_flights(self):
         titles = [
             "Split – Dublin povratne aviokarte",
@@ -36,37 +39,51 @@ class SourceTests(unittest.TestCase):
             )
             + "</channel></rss>"
         )
-        rows = list(letovi.parse(rss.encode(), "RSS", CONFIG["letovi"]["origins"]))
+        rows = list(letovi.offers(letovi.rss(rss.encode()), "RSS", CONFIG["letovi"]))
         self.assertEqual(len(rows), 5)
         self.assertEqual(rows[1]["status"], "Paket sa smještajem")
         self.assertEqual(rows[0]["date"], "2026-12-24")
 
-    @patch.dict(letovi.FEEDS, {"Example": "https://example.org/feed/"}, clear=True)
+    def test_price_hint(self):
+        for title in ("Povratni let 100 €", "Povratne aviokarte 59,90 eura"):
+            self.assertEqual(letovi.category(title, 100), "Povratna do 100 €")
+        for title in ("Povratni let 100,01 €", "Let 65 €", "Povratni let 1.099 €",
+                      "Povratne karte za 70 € i 120 €"):
+            self.assertEqual(letovi.category(title, 100), "Ponuda leta")
+        self.assertEqual(letovi.category("Povratni let i hotel 95 €", 100), "Paket sa smještajem")
+
+    @patch.dict(letovi.PORTALS, {"Example": ("https://example.org", 10)}, clear=True)
     @patch.object(letovi, "request")
-    def test_bad_rss_falls_back_to_wordpress(self, request):
+    def test_public_json_first_with_rss_fallback(self, request):
         row = {"title": {"rendered": "Let iz Zagreba za Oslo &amp; povratak"},
                "link": URL, "date_gmt": "2026-12-23T23:30:00"}
-        request.side_effect = [b"<html></body>", json.dumps([row]).encode()]
+        request.return_value = json.dumps([row]).encode()
         offers = list(letovi.collect(CONFIG["letovi"]))
-        self.assertEqual(len(offers), 1)
+        request.assert_called_once_with(
+            "https://example.org/wp-json/wp/v2/posts?per_page=10&_fields=title,link,date_gmt")
         self.assertEqual(offers[0]["date"], "2026-12-24")
         self.assertIn("& povratak", offers[0]["title"])
-        request.side_effect = [b"<html></body>", b"<html>"]
-        with self.assertRaisesRegex(letovi.FeedError, "Example"):
+        rss = (f"<rss><channel><item><title>{row['title']['rendered']}</title>"
+               f"<link>{URL}</link><pubDate>Wed, 23 Dec 2026 23:30:00 +0000</pubDate>"
+               "</item></channel></rss>")
+        request.side_effect = [b"<html>", rss.encode()]
+        with self.assertLogs(letovi.LOG, "WARNING"):
+            self.assertEqual(list(letovi.collect(CONFIG["letovi"])), offers)
+        request.side_effect = [b"{}", b"<html>"]
+        with self.assertLogs(letovi.LOG, "WARNING"), self.assertRaises(letovi.FeedError):
             list(letovi.collect(CONFIG["letovi"]))
 
     @patch.object(letovi, "read_source")
     def test_one_unavailable_feed_preserves_only_its_own_rows(self, read):
-        first, second = letovi.FEEDS
+        first, second = letovi.PORTALS
         cached = item(first, "Cached deal", URL)
         expired = item(second, "Expired deal", URL + "2")
         fresh = item(second, "New deal", URL + "3")
         read.side_effect = [letovi.FeedError(first), [fresh]]
-        with self.assertLogs(letovi.LOG, "WARNING"):
-            rows = list(letovi.collect(CONFIG["letovi"], [cached, expired]))
+        rows = list(letovi.collect(CONFIG["letovi"], [cached, expired]))
         self.assertEqual(rows, [cached, fresh])
         read.side_effect = [letovi.FeedError(first), letovi.FeedError(second)]
-        with self.assertLogs(letovi.LOG, "WARNING"), self.assertRaises(letovi.FeedError):
+        with self.assertRaises(letovi.FeedError):
             list(letovi.collect(CONFIG["letovi"], [cached, expired]))
 
     def test_traffic(self):
