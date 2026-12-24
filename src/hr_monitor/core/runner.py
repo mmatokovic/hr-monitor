@@ -90,7 +90,11 @@ def update(name, settings, directory, dry_run=False):
             if path.exists()
             else None
         )
-        current = index(SOURCES[name](settings))
+        collect = SOURCES[name]
+        if name == "letovi" and old is not None:
+            current = index(collect(settings, previous=old.values()))
+        else:
+            current = index(collect(settings))
         events = compare(name, old, current)
         LOG.info(
             "%s: %d items, %d events, ntfy %s%s",

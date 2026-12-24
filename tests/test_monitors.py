@@ -54,6 +54,20 @@ class SourceTests(unittest.TestCase):
         with self.assertRaisesRegex(letovi.FeedError, "Example"):
             list(letovi.collect(CONFIG["letovi"]))
 
+    @patch.object(letovi, "read_source")
+    def test_one_unavailable_feed_preserves_only_its_own_rows(self, read):
+        first, second = letovi.FEEDS
+        cached = item(first, "Cached deal", URL)
+        expired = item(second, "Expired deal", URL + "2")
+        fresh = item(second, "New deal", URL + "3")
+        read.side_effect = [letovi.FeedError(first), [fresh]]
+        with self.assertLogs(letovi.LOG, "WARNING"):
+            rows = list(letovi.collect(CONFIG["letovi"], [cached, expired]))
+        self.assertEqual(rows, [cached, fresh])
+        read.side_effect = [letovi.FeedError(first), letovi.FeedError(second)]
+        with self.assertLogs(letovi.LOG, "WARNING"), self.assertRaises(letovi.FeedError):
+            list(letovi.collect(CONFIG["letovi"], [cached, expired]))
+
     def test_traffic(self):
         road = {
             "street": "Ilica",
@@ -121,11 +135,11 @@ class CoreTests(unittest.TestCase):
             patch.dict(runner.SOURCES) as sources,
         ):
             root = Path(tmp)
-            sources["letovi"] = lambda _: [row]
+            sources["letovi"] = lambda _, **kw: [row]
             runner.run(CONFIG, ["letovi"], root)
             notify.assert_not_called()
             previous = (root / "letovi.json").read_bytes()
-            sources["letovi"] = lambda _: [dict(row, title="Updated")]
+            sources["letovi"] = lambda _, **kw: [dict(row, title="Updated")]
             runner.run(CONFIG, ["letovi"], root, dry_run=True)
             notify.assert_not_called()
             self.assertEqual((root / "letovi.json").read_bytes(), previous)
@@ -138,7 +152,7 @@ class CoreTests(unittest.TestCase):
             runner.run(CONFIG, ["letovi"], root)
             runner.run(CONFIG, ["letovi"], root)
             notify.assert_called_once()
-            sources["letovi"] = lambda _: 1 / 0
+            sources["letovi"] = lambda _, **kw: 1 / 0
             sources["carina"] = lambda _: [row]
             with self.assertLogs("hr-monitor", "ERROR"):
                 self.assertEqual(runner.run(CONFIG, ["letovi", "carina"], root), 1)

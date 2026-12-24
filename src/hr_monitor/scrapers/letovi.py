@@ -83,17 +83,38 @@ class FeedError(RuntimeError):
         super().__init__(f"{source}: RSS and WordPress unavailable")
 
 
-def collect(config):
-    for source, url in FEEDS.items():
-        # Parse a whole source before yielding, so a failed feed cannot leak partial results.
+def read_source(source, url, config):
+    # Parse a whole source before yielding, so a failed feed cannot leak partial results.
+    try:
+        rows = list(parse(request(url), source, config["origins"]))
+    except (ElementTree.ParseError, ValueError, TypeError, RuntimeError) as exc:
+        LOG.warning("%s RSS: %s. Trying WordPress.", source, type(exc).__name__)
+        limit = 36 if source == "Putujmo jeftino" else 10
+        api = url.removesuffix("feed/") + "wp-json/wp/v2/posts?per_page=36&_fields=title,link,date_gmt"
         try:
-            rows = list(parse(request(url), source, config["origins"]))
-        except (ElementTree.ParseError, ValueError, TypeError, RuntimeError) as exc:
-            LOG.warning("%s RSS: %s. Trying WordPress.", source, type(exc).__name__)
-            limit = 36 if source == "Putujmo jeftino" else 10
-            api = url.removesuffix("feed/") + "wp-json/wp/v2/posts?per_page=36&_fields=title,link,date_gmt"
-            try:
-                rows = list(wordpress(request(api), source, config["origins"], limit))
-            except (ValueError, KeyError, TypeError, AttributeError, RuntimeError) as error:
-                raise FeedError(source) from error
-        yield from rows
+            rows = list(wordpress(request(api), source, config["origins"], limit))
+        except (ValueError, KeyError, TypeError, AttributeError, RuntimeError) as error:
+            raise FeedError(source) from error
+    return rows
+
+
+def collect(config, previous=None):
+    """Keep the last known rows of a failed feed without suppressing the other."""
+    failed = []
+    current = []
+    for source, url in FEEDS.items():
+        try:
+            current.extend(read_source(source, url, config))
+        except FeedError as exc:
+            cached = [i for i in (previous or []) if i["source"] == source]
+            if previous is None:
+                raise
+            failed.append(exc)
+            LOG.warning("%s: keeping %d cached records", source, len(cached))
+            current.extend(cached)
+    if len(failed) == len(FEEDS):
+        raise FeedError(", ".join(FEEDS)) from failed[-1]
+    if failed:
+        for exc in failed:
+            print(f"::warning::{exc}. Showing last known offers for this source.")
+    yield from current
