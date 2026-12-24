@@ -8,7 +8,7 @@ on:
       monitor:
         type: choice
         description: Monitor
-        options: [all, letovi, poticaji, promet, carina]
+        options: [all, letovi, poticaji, fus, promet, carina]
         default: all
   schedule:
     - cron: "17,47 * * * *"
@@ -51,6 +51,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_LETOVI: ${{ secrets.NTFY_LETOVI }}
           NTFY_POTICAJI: ${{ secrets.NTFY_POTICAJI }}
+          NTFY_FUS: ${{ secrets.NTFY_FUS }}
           NTFY_PROMET: ${{ secrets.NTFY_PROMET }}
           NTFY_CARINA: ${{ secrets.NTFY_CARINA }}
         run: |

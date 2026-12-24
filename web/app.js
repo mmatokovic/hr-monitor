@@ -3,6 +3,7 @@ const [source, statusFilter] = document.querySelectorAll('select');
 const notes = {
   letovi: 'Ponude iz Zagreba, Zadra i Splita. Datum označava objavu. Cijene su iz naslova i mogu uključivati smještaj. Provjeri dostupnost na izvoru.',
   poticaji: 'Pozivi FZOEU-a i mjere HZZ-a. Prikaz uključuje zatvorene pozive.',
+  fus: 'Zagreb · Javni upiti za manje poslove. Datum je približan. Termin i dostupnost provjeri na portalu. Za kontakt može trebati račun. eMajstor otvara popis zadnjih projekata.',
   promet: 'Zatvaranja prometnica u Zagrebu. Poveznice otvaraju kartu. Vrijeme je lokalno, a podaci nisu ažurirani u stvarnom vremenu.',
   carina: 'Javne prodaje Carinske uprave. Rok i uvjete provjeri u pojedinom pozivu.'
 };

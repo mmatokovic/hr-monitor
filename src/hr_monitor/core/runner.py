@@ -7,13 +7,14 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-from ..scrapers import carina, letovi, poticaji, promet
+from ..scrapers import carina, fus, letovi, poticaji, promet
 from .http import request
 from .items import ZONE
 
 SOURCES = {
     "letovi": letovi.collect,
     "poticaji": poticaji.collect,
+    "fus": fus.collect,
     "promet": promet.collect,
     "carina": carina.collect,
 }
@@ -91,7 +92,7 @@ def update(name, settings, directory, dry_run=False):
             else None
         )
         collect = SOURCES[name]
-        if name == "letovi" and old is not None:
+        if name in {"letovi", "fus"} and old is not None:
             current = index(collect(settings, previous=old.values()))
         else:
             current = index(collect(settings))

@@ -10,6 +10,12 @@ label = "Državni poticaji"
 topic = "NTFY_POTICAJI"
 schedule = "21 */2 * * *"
 
+[fus]
+label = "Fuš u Zagrebu"
+topic = "NTFY_FUS"
+schedule = "21 */2 * * *"
+max_age_days = 7
+
 [promet]
 label = "Promet u Zagrebu"
 topic = "NTFY_PROMET"
