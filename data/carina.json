@@ -1,21 +1,12 @@
 {
   "name": "Carinske prodaje",
-  "changed": "2026-12-24T09:49:04+01:00",
+  "changed": "2026-12-24T10:03:29+01:00",
   "items": [
     {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-17-28-12-2028/21064",
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za XVII. javnu prodaju za robu PCU Split: naočale za plivanje; 17. - 28. 12. 2028.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-17-28-12-2028/21064",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvi-javnu-prodaju-za-robu-pcu-split-pocincani-dijelovi-za-oluke-16-24-12-2026/21054",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za XVI. javnu prodaju za robu PCU Split: pocinčani dijelovi za oluke, 16. – 24. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvi-javnu-prodaju-za-robu-pcu-split-pocincani-dijelovi-za-oluke-16-24-12-2026/21054",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
