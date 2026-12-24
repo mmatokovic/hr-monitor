@@ -1,19 +1,7 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-24T20:49:20+01:00",
+  "changed": "2026-12-25T00:00:44+01:00",
   "items": [
-    {
-      "id": "pravi:/popravak-balkonskih-vrata-42",
-      "source": "PraviMajstor",
-      "title": "Popravak balkonskih vrata",
-      "url": "https://pravimajstor.hr/popravak-balkonskih-vrata-42",
-      "status": "Sitni popravci",
-      "date": "2026-12-20",
-      "detail": "Zagreb · Za dogovor · Vjerojatno lakše · Prijava za kontakt",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Vjerojatno lakše"
-    },
     {
       "id": "siterice:38928",
       "source": "Siterice",
@@ -70,18 +58,6 @@
       "status": "Čišćenje",
       "date": "2026-12-20",
       "detail": "Zagreb · Za dogovor · Provjeri opseg · Ponavlja se · Prijava za kontakt",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Provjeri opseg"
-    },
-    {
-      "id": "pravi:/popravak-limenih-vrata",
-      "source": "PraviMajstor",
-      "title": "Popravak limenih vrata",
-      "url": "https://pravimajstor.hr/popravak-limenih-vrata",
-      "status": "Sitni popravci",
-      "date": "2026-12-20",
-      "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
