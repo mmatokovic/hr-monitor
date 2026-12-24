@@ -50,6 +50,8 @@ def compare(name, previous, current):
         return []
     events = []
     for key, entry in current.items():
+        if name == "fus" and entry.get("window", fus.UNSCHEDULED) == fus.UNSCHEDULED:
+            continue
         old = previous.get(key)
         if old == entry:
             continue
@@ -110,7 +112,7 @@ def update(name, settings, directory, dry_run=False):
         snapshot = {
             "name": settings["label"],
             "changed": datetime.now(ZONE).isoformat(timespec="seconds"),
-            "items": sorted(
+            "items": list(current.values()) if name == "fus" else sorted(
                 current.values(), key=lambda row: (row["date"], row["id"]), reverse=True
             ),
         }

@@ -1,9 +1,9 @@
 const $ = s => document.querySelector(s);
-const [source, statusFilter] = document.querySelectorAll('select');
+const [source, statusFilter, scheduleFilter] = document.querySelectorAll('select');
 const notes = {
   letovi: 'Ponude iz Zagreba, Zadra i Splita. Datum označava objavu. Cijene su iz naslova i mogu uključivati smještaj. Provjeri dostupnost na izvoru.',
   poticaji: 'Pozivi FZOEU-a i mjere HZZ-a. Prikaz uključuje zatvorene pozive.',
-  fus: 'Zagreb · Javni upiti za manje poslove. Datum je približan. Termin i dostupnost provjeri na portalu. Za kontakt može trebati račun. eMajstor otvara popis zadnjih projekata.',
+  fus: 'Prvo vikend i termini nakon 15 h. „Za dogovor“ ostaje bez obavijesti. Zahtjevnost je procjena, datum približan. Provjeri termin i cijenu na portalu. eMajstor otvara popis projekata.',
   promet: 'Zatvaranja prometnica u Zagrebu. Poveznice otvaraju kartu. Vrijeme je lokalno, a podaci nisu ažurirani u stvarnom vremenu.',
   carina: 'Javne prodaje Carinske uprave. Rok i uvjete provjeri u pojedinom pozivu.'
 };
@@ -19,6 +19,7 @@ function render(){
   if(!d){$('[role=status]').textContent='Izvor nije dostupan.';return;}
   const rows=d.items.filter(i=>(!source.value||source.value===i.source)&&
     (!statusFilter.value||statusFilter.value===i.status)&&
+    (selected!=='fus'||!scheduleFilter.value||scheduleFilter.value===i.window)&&
     terms.every(t=>fold([i.source,i.title,i.status,i.detail].join(' ')).includes(t)));
   $('[role=status]').textContent=rows.length+' rezultata · Zadnja promjena '+date(d.changed);
   for(const i of rows){
@@ -36,6 +37,8 @@ function choose(){
   for(const key of keys) buttons[key].setAttribute('aria-pressed',String(key===selected));
   $('#note').textContent=notes[selected];
   $('#history').href='https://github.com/mmatokovic/hr-monitor/commits/main/data/'+selected+'.json';
+  scheduleFilter.hidden=selected!=='fus';
+  scheduleFilter.selectedIndex=0;
   $('input').value='';
   for(const [menu,field] of [[source,'source'],[statusFilter,'status']]){
     menu.length=1;
@@ -56,7 +59,7 @@ async function start(){
     b.append(el('b',data[key]?.items.length??'—')); b.onclick=()=>location.hash=key;
     $('nav').append(b);buttons[key]=b;
   }
-  $('input').oninput=source.onchange=statusFilter.onchange=render;
+  $('input').oninput=source.onchange=statusFilter.onchange=scheduleFilter.onchange=render;
   window.onhashchange=choose;choose();
 }
 start();

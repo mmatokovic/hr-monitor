@@ -24,7 +24,7 @@ PAGES["siterice"] = SITERICE + "/zelim-biti-siterica/18979-zagreb"
 CITY = re.compile(r"(?:Novi )?Zagreb(?:-dio)?|Sesvete", re.I)
 SKIP = re.compile(
     r"\b(plinsk|plin\b|elektri|strujn|utičnic|osigurač|bojler|radijator|instalacij"
-    r"|puno radno vrijeme|svakodnevno|svaki dan|isključivo ujutro)", re.I
+    r"|puno radno vrijeme|svakodnevno|svaki dan)", re.I
 )
 
 
@@ -42,22 +42,83 @@ def posted(value, now):
     return datetime.strptime(value, fmt).date()
 
 
-def hints(text):
-    tags = ["Zagreb"]
-    for pattern, tag in [
-        (r"\b(vikend|subot|nedjelj)", "Spominje vikend"),
-        (r"\b(poslije ?podne|popodne|navečer|večernj|nakon (?:1[5-9]|2[0-2])\b)", "Popodne / navečer"),
-        (r"\b(redov|tjedn|mjesečn|svak[ai] dva)", "Ponavlja se"),
-    ]:
-        if re.search(pattern, text, re.I):
-            tags.append(tag)
+UNSCHEDULED = "Za dogovor"
+WEEKEND = re.compile(r"\b(?:vikend\w*|subot\w*|nedjelj\w*)\b", re.I)
+TIME = re.compile(
+    r"\b(?:od|nakon|iza|poslije|u)\s+([01]?\d|2[0-3])(?:[:.]([0-5]\d))?"
+    r"(?:\s*(?:h|sat(?:a|i)?))?(?!\w|[.:,]\d)"
+    r"(?!\s*(?:m\b|m2|m²|cm|kvadrat|€|eur|kg|komad|godin|minut|osob|dan))", re.I
+)
+RATE = re.compile(r"(?<![\d.,])(\d{1,3}(?:[.,]\d{1,2})?)\s*(?:€|eur[ao]?)"
+                  r"\s*(?:/|po\s+)\s*(?:sat(?:u)?|h)\b", re.I)
+
+
+def availability(text):
+    """Only explicit windows can trigger a push. Keep ambiguous offers on Pages."""
+    text = text.casefold()
+    text = re.sub(r"\b(vikend\w*|subot\w*|nedjelj\w*)\s+(?:ne\b|nikako|nikad)", "", text)
+    # Do not mistake a deadline, delivery time or excluded day for a work slot.
+    text = re.sub(r"\b(?:ne može|ne mogu|ne odgovara|osim|bez|ne|nije moguće|nikako|nikad|"
+                  r"dostav\w*|nazvati|zvati|poziv\w*|kontakt\w*|rok)\b[^,;.!?]*", "", text)
+    if WEEKEND.search(text):
+        return "Vikend"
+    times = list(TIME.finditer(text))
+    if any(int(t[1]) >= 15 for t in times) or re.search(r"\b(navečer|uvečer|večernj\w*)\b", text):
+        return "Nakon 15 h"
+    if re.search(r"\b(isključivo|samo)\s+(?:radnim dan\w*\s+)?(?:ujutro|prijepodne|do 1[0-5]\b)", text):
+        return None
+    if times and re.search(r"\b(radnim dan\w*|od ponedjeljka do petka|isključivo|samo u)\b", text):
+        return None
+    start = re.search(r"\b(?:pon\w*\s*[-–]\s*pet\w*|radnim dan\w*)\s+"
+                      r"(\d{1,2})(?::\d\d)?\s*[-–]\s*\d{1,2}\b", text)
+    if start:
+        return "Nakon 15 h" if 15 <= int(start[1]) <= 23 else None
+    return UNSCHEDULED
+
+
+def difficulty(text):
+    if re.search(r"\b(selidb|odvoz|tešk|generaln|nakon radova|stakl|štem|tuš|"
+                 r"montaž\w* (?:ikea )?kuhinj|demontaž|na visini|ugradben)", text, re.I):
+        return "Zahtjevnije"
+    if re.search(r"\b(polic[aeu]|komod|noćni ormarić|stolic|kvak|ručk|šark|pant[aeu]|"
+                 r"karniš|vodilic|šetnj|instrukcij)", text, re.I):
+        return "Vjerojatno lakše"
+    area = re.search(r"\b(\d{1,4})\s*(?:m²|m2|kvadrat)", text, re.I)
+    if area and int(area[1]) <= 60 and re.search(r"ured|stan|čišćen", text, re.I):
+        return "Vjerojatno lakše"
+    return "Provjeri opseg"
+
+
+def job(source, title, url, *, key, date, status, text, note):
+    window = availability(text)
+    if window is None:
+        return
+    effort = difficulty(text)
+    tags = ["Zagreb", window, effort]
+    if re.search(r"\b(redov|tjedn|mjesečn|svak[ai] dva)", text, re.I):
+        tags.append("Ponavlja se")
     area = re.search(r"\b\d{1,3}\s*(?:m²|m2|kvadrat\w*)", text, re.I)
     if area:
         tags.append(area[0])
-    rate = re.search(r"\b(\d{1,2}(?:[.,]\d{1,2})?)\s*(?:€|eur[ao]?)\s*(?:/|po )\s*(?:sat|h)\b", text, re.I)
-    if rate:
-        tags.append(rate[1] + " €/sat")
-    return " · ".join(tags)
+    rates = RATE.findall(text)
+    hourly = None
+    if len(rates) == 1 and not re.search(r"\d\s*[-–]\s*\d+\s*(?:€|eur)", text, re.I):
+        hourly = float(rates[0].replace(",", "."))
+        tags.append(rates[0] + " €/sat")
+    tags.append(note)
+    row = item(source, title, url, key=key, date=date, status=status, detail=" · ".join(tags))
+    yield dict(row, window=window, hourly_eur=hourly, effort=effort)
+
+
+def priority(row):
+    """Sort by availability, avoid heavy work, then pay, simplicity and recency."""
+    return (
+        row.get("window", UNSCHEDULED) != UNSCHEDULED,
+        row.get("effort") != "Zahtjevnije",
+        row.get("hourly_eur") or 0,
+        row.get("effort") == "Vjerojatno lakše",
+        row["date"], row["id"],
+    )
 
 
 def cleaning_title(text):
@@ -87,15 +148,17 @@ def emajstor(page, slug, now):
         # Cards have neither a permalink nor an ID. Ignore changing relative times.
         key = sha256((title + "\n" + text).encode()).hexdigest()[:20]
         link = EMAJSTOR + slug + "#projectsContainer"
+        subject = title + " " + text
         if slug == "servis_za_ciscenje":
             title = cleaning_title(title + " " + text)
         elif re.search(r"@|https?:|(?:\D*\d){6}|\b(ulic\w*|cesta|trg|kontakt|tel|mob)\b", title, re.I):
             title = CATEGORIES[slug]
         else:
             link += ":~:text=" + quote(title.rstrip("."), safe="")
-        yield item("eMajstor", title, link,
-                   key=slug + ":" + key, date=published.isoformat(),
-                   status=CATEGORIES[slug], detail=hints(text) + " · Popis projekata")
+        yield from job(
+            "eMajstor", title, link, key=slug + ":" + key, date=published.isoformat(),
+            status=CATEGORIES[slug], text=subject, note="Popis projekata",
+        )
 
 
 def pravi(page, now):
@@ -128,8 +191,10 @@ def pravi(page, now):
         if not re.fullmatch(r"/[a-z0-9-]+/?", path):
             raise ValueError("Invalid job link")
         title = re.sub(r"-\d+$", "", path.strip("/")).replace("-", " ").capitalize()
-        yield item("PraviMajstor", title, PRAVI + path, key="pravi:" + path,
-                   status=category, date=day.isoformat(), detail=hints(text) + " · Prijava za kontakt")
+        yield from job(
+            "PraviMajstor", title, PRAVI + path, key="pravi:" + path, status=category,
+            date=day.isoformat(), text=text, note="Prijava za kontakt",
+        )
 
 
 def siterice(page, now):
@@ -138,7 +203,8 @@ def siterice(page, now):
         raise ValueError("Missing job listings")
     for card in cards:
         badge = card.select_one(".vertical-badge__text")
-        if not badge or clean(badge.text) != "Čišćenje kućanstva":
+        category = clean(badge.text) if badge else ""
+        if category not in ("Čišćenje kućanstva", "Briga za kućne ljubimce", "Instrukcije"):
             continue
         anchor = card.select_one(".advertising-card__heading")
         stamp = card.select_one(".advertising-card__posted_at")
@@ -148,21 +214,31 @@ def siterice(page, now):
         if not re.fullmatch(r"/za-siterice/ponude-za-posao/\d+", path):
             raise ValueError("Invalid job link")
         text = clean(card.select_one(".advertising-card__text").text)
-        if not SKIP.search(text):
-            detail = hints(text)
-            rate = card.select_one(".advertising-card__badge--rate")
-            if rate and re.fullmatch(r"\d{1,2}(?:[.,]\d{1,2})?", rate.text.strip()):
-                detail += " · Iznos u oglasu " + rate.text.strip() + " €"
-            yield item("Siterice", cleaning_title(text), SITERICE + path,
-                       key="siterice:" + path.rsplit("/", 1)[1], status="Čišćenje",
-                       date=posted(stamp.text, now).isoformat(),
-                       detail=detail + " · Prijava za kontakt")
+        if SKIP.search(text):
+            continue
+        if category == "Briga za kućne ljubimce":
+            if not re.search(r"šetnj|šetati|prošet", text, re.I):
+                continue
+            title = category = "Šetnja pasa"
+        elif category == "Instrukcije":
+            title = category
+        else:
+            title, category = cleaning_title(text), "Čišćenje"
+        note = "Prijava za kontakt"
+        rate = card.select_one(".advertising-card__badge--rate")
+        if rate and re.fullmatch(r"\d{1,2}(?:[.,]\d{1,2})?", rate.text.strip()):
+            note += " · Iznos u oglasu " + rate.text.strip() + " €"
+        yield from job(
+            "Siterice", title, SITERICE + path, key="siterice:" + path.rsplit("/", 1)[1],
+            status=category, date=posted(stamp.text, now).isoformat(), text=text, note=note,
+        )
 
 
 def collect(config, previous=()):
     now = datetime.now(ZONE)
     cutoff = (now.date() - timedelta(days=config["max_age_days"])).isoformat()
     old = {row["id"]: row for row in previous}
+    jobs = []
     successes = 0
     for slug, url in PAGES.items():
         try:
@@ -177,6 +253,7 @@ def collect(config, previous=()):
             if row["id"] in old:
                 row["date"] = old[row["id"]]["date"]
             if cutoff <= row["date"] <= now.date().isoformat():
-                yield row
+                jobs.append(row)
     if not successes:
         raise RuntimeError("No job source available")
+    yield from sorted(jobs, key=priority, reverse=True)

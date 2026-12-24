@@ -8,7 +8,7 @@ Pet neovisnih monitora, zajednički pregled i obavijesti preko ntfy. U direktori
 | --- | --- | --- |
 | [Letovi](data/letovi.json) | [Putujmo jeftino](https://putujmojeftino.com/wp-json/wp/v2/posts?per_page=36&_fields=title,link,date_gmt) i [Putoholičari](https://putoholicari.net.hr/wp-json/wp/v2/posts?per_page=10&_fields=title,link,date_gmt), polasci iz Zagreba, Zadra i Splita | Svaka 4 sata |
 | [Državni poticaji](data/poticaji.json) | [FZOEU](https://www.fzoeu.hr/hr/nacionalni-javni-pozivi-i-natjecaji/1367) i [mjere HZZ-a](https://mjere.hzz.hr/), uključujući promjene statusa poziva Fonda | Svaka 2 sata |
-| [Fuš u Zagrebu](https://mmatokovic.github.io/hr-monitor/#fus) | Montaža i popravak namještaja, sitni popravci i čišćenje u Zagrebu, Novom Zagrebu i Sesvetama | Svaka 2 sata |
+| [Fuš u Zagrebu](https://mmatokovic.github.io/hr-monitor/#fus) | Montaža i popravak namještaja, sitni popravci, čišćenje, šetnje pasa i instrukcije u Zagrebu, Novom Zagrebu i Sesvetama | Svaka 2 sata |
 | [Promet](data/promet.json) | [Grad Zagreb, zatvaranja prometnica](https://data.zagreb.hr/hr/dataset/prometnice), početak, očekivani kraj i lokacija | Svakih 30 minuta |
 | [Carinske prodaje](data/carina.json) | [Carinska uprava](https://carina.gov.hr/pristup-informacijama/nabava-prodaje-i-oglasi/javna-prodaja/2735), PCU Zagreb, Rijeka, Osijek i Split te usmene javne dražbe | Svakih 6 sati |
 
@@ -18,9 +18,11 @@ Pokreni `python -m hr_monitor run fus --dry-run` za provjeru bez slanja obavijes
 
 - [eMajstor](https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer) prikazuje zadnje projekte za kućne majstore, montažu namještaja, popravak namještaja i čišćenje. Poveznica otvara popis u odgovarajućoj kategoriji. Potraži naslov iz obavijesti.
 - [PraviMajstor](https://pravimajstor.hr/potraznja) vodi na pojedinačne upite odabrane po ključnim riječima.
-- [Siterice](https://www.siterice.hr/zelim-biti-siterica/18979-zagreb) prikazuju nedavne datirane upite za čišćenje. Otvori poveznicu nakon prijave.
+- [Siterice](https://www.siterice.hr/zelim-biti-siterica/18979-zagreb) prikazuju nedavne datirane upite za čišćenje, šetnje pasa i instrukcije. Otvori poveznicu nakon prijave.
 
-Prikaz obuhvaća upite stare do sedam dana (`max_age_days`). Relativni datumi su približni. Oznake za vikend, popodne i cijenu ovise o javnom tekstu. Uključeni su i upiti bez termina. Provjeri termin, cijenu i dostupnost s naručiteljem. Javni pregledi prikazuju samo dio potražnje. Monitor ne šalje prijave i ne sprema opise naručitelja. Pri grešci na jednoj stranici čuva njezine prethodne upite do isteka i provjerava ostale.
+Prikaz obuhvaća upite stare do sedam dana (`max_age_days`). Relativni datumi su približni. ntfy javlja samo upite u kojima prepoznamo vikend, večer ili početak od 15 h nadalje. Bez jasnog termina upit ostaje na stranici pod „Za dogovor“. Oznaka „popodne“ sama nije dovoljna za obavijest. Prepoznavanje iz kratkih opisa može pogriješiti.
+
+Na vrhu su upiti s odgovarajućim terminom. Unutar skupine zahtjevniji radovi idu na kraj, a prednost imaju više izričito navedene satnice, zatim vjerojatno lakši i noviji zadaci. Procjena se temelji na ključnim riječima i površini. Iznos bez jedinice vremena ne računamo kao satnicu. Provjeri termin, cijenu i dostupnost s naručiteljem. Javni pregledi prikazuju samo dio potražnje. Monitor ne šalje prijave i ne sprema opise naručitelja. Pri grešci na jednoj stranici čuva njezine prethodne upite do isteka i provjerava ostale.
 
 ## Letovi bez registracije
 
