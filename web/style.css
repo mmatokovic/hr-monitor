@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+:root{--ink:#172e3b;--green:#00675a;--line:#d6dfdf;--muted:#526974}
+body{margin:0;background:#f6f8f6;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+.wrap{max-width:1060px;margin:auto;padding:0 24px}
+header{background:var(--ink);color:white}
+header .wrap,.meta,article,nav,section{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .wrap{padding-block:18px}
+header strong{font-size:20px;letter-spacing:-.7px}header strong span{color:#7fe3be}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}header a{color:white;font-size:14px}
+.kicker{font-size:12px;color:var(--green);letter-spacing:1.6px;font-weight:700;margin:42px 0 6px}
+h1{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-1.7px;margin:0 0 24px}
+button,input,select{font:inherit;background:white;border:1px solid var(--line);border-radius:10px;padding:12px;color:inherit;min-width:0}
+button{flex:1;text-align:left;cursor:pointer;font-size:15px;font-weight:600;align-self:stretch}
+button b{display:block;font-size:27px;font-variant-numeric:tabular-nums}
+button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+section{margin:28px 0 16px}input{flex:1}
+.meta,#note,footer,small{font-size:14px;color:var(--muted)}
+#note{margin:8px 0 22px}
+#items{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+article{padding:18px 20px;align-items:flex-start;border-bottom:1px solid var(--line)}
+article:last-child{border:0}article a{display:block;font-weight:650;font-size:17px;margin:4px 0;color:var(--ink);overflow-wrap:anywhere}
+article span{flex:none;padding:4px 10px;border-radius:6px;color:var(--green);background:#def5eb;font-size:13px;font-weight:600}
+article .closed{color:#80521c;background:#fff2dc}
+footer{padding:30px 0 40px}
+@media(max-width:720px){.wrap{padding-inline:15px}nav,section{display:grid;grid-template-columns:1fr 1fr;gap:8px}input{grid-column:span 2;width:100%}article{display:block;padding:14px}article span{display:inline-block;margin-top:8px}.meta{flex-wrap:wrap}button{font-size:14px}}

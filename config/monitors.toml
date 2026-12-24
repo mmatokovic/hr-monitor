@@ -1,0 +1,22 @@
+[letovi]
+label = "Letovi"
+topic = "NTFY_LETOVI"
+schedule = "25 */4 * * *"
+origins = ["Zagreb", "Zadar", "Split"]
+
+[poticaji]
+label = "Državni poticaji"
+topic = "NTFY_POTICAJI"
+schedule = "21 */2 * * *"
+
+[promet]
+label = "Promet u Zagrebu"
+topic = "NTFY_PROMET"
+schedule = "17,47 * * * *"
+# Empty means all streets. Otherwise match any of these substrings.
+streets = []
+
+[carina]
+label = "Carinske prodaje"
+topic = "NTFY_CARINA"
+schedule = "29 */6 * * *"
