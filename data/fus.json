@@ -1,0 +1,87 @@
+{
+  "name": "Fuš u Zagrebu",
+  "changed": "2026-12-24T20:46:08+01:00",
+  "items": [
+    {
+      "id": "siterice:38928",
+      "source": "Siterice",
+      "title": "Čišćenje stana",
+      "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/38928",
+      "status": "Čišćenje",
+      "date": "2026-12-23",
+      "detail": "Zagreb · Prijava za kontakt"
+    },
+    {
+      "id": "siterice:38909",
+      "source": "Siterice",
+      "title": "Čišćenje stana",
+      "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/38909",
+      "status": "Čišćenje",
+      "date": "2026-12-22",
+      "detail": "Zagreb · Prijava za kontakt"
+    },
+    {
+      "id": "montaza_namjestaja:f07e2ff939d986387d6d",
+      "source": "eMajstor",
+      "title": "Montaža IKEA kuhinje s aparati...",
+      "url": "https://www.emajstor.hr/imenik/montaza_namjestaja#projectsContainer:~:text=Monta%C5%BEa%20IKEA%20kuhinje%20s%20aparati",
+      "status": "Montaža namještaja",
+      "date": "2026-12-22",
+      "detail": "Zagreb · Popis projekata"
+    },
+    {
+      "id": "manje_popravke_namjestaja:b6fe4ebf89fedbaacb8b",
+      "source": "eMajstor",
+      "title": "Popravak kutne garniture",
+      "url": "https://www.emajstor.hr/imenik/manje_popravke_namjestaja#projectsContainer:~:text=Popravak%20kutne%20garniture",
+      "status": "Popravak namještaja",
+      "date": "2026-12-21",
+      "detail": "Zagreb · Popis projekata"
+    },
+    {
+      "id": "manje_popravke_namjestaja:158a00031c75613d8205",
+      "source": "eMajstor",
+      "title": "Popravak kuhinjskog elementa i...",
+      "url": "https://www.emajstor.hr/imenik/manje_popravke_namjestaja#projectsContainer:~:text=Popravak%20kuhinjskog%20elementa%20i",
+      "status": "Popravak namještaja",
+      "date": "2026-12-21",
+      "detail": "Zagreb · Popis projekata"
+    },
+    {
+      "id": "brzi_popravci:ce2f86f2b3f5806bd2fe",
+      "source": "eMajstor",
+      "title": "Montaža tuš vrata",
+      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Monta%C5%BEa%20tu%C5%A1%20vrata",
+      "status": "Sitni popravci",
+      "date": "2026-12-21",
+      "detail": "Zagreb · Popis projekata"
+    },
+    {
+      "id": "siterice:38820",
+      "source": "Siterice",
+      "title": "Čišćenje stana",
+      "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/38820",
+      "status": "Čišćenje",
+      "date": "2026-12-20",
+      "detail": "Zagreb · Ponavlja se · Prijava za kontakt"
+    },
+    {
+      "id": "pravi:/popravak-limenih-vrata",
+      "source": "PraviMajstor",
+      "title": "Popravak limenih vrata",
+      "url": "https://pravimajstor.hr/popravak-limenih-vrata",
+      "status": "Sitni popravci",
+      "date": "2026-12-20",
+      "detail": "Zagreb · Prijava za kontakt"
+    },
+    {
+      "id": "pravi:/popravak-balkonskih-vrata-42",
+      "source": "PraviMajstor",
+      "title": "Popravak balkonskih vrata",
+      "url": "https://pravimajstor.hr/popravak-balkonskih-vrata-42",
+      "status": "Sitni popravci",
+      "date": "2026-12-20",
+      "detail": "Zagreb · Prijava za kontakt"
+    }
+  ]
+}
