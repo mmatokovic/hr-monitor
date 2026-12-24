@@ -15,6 +15,7 @@ CONFIG = tomllib.loads(Path("config/monitors.toml").read_text())
 URL = "https://example.org/a"
 
 
+@patch.dict(os.environ, {"TRAVELPAYOUTS_TOKEN": ""})
 class SourceTests(unittest.TestCase):
     def test_flights(self):
         titles = [

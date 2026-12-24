@@ -54,6 +54,11 @@ def compare(name, previous, current):
             continue
         if not old:
             label = "Novo"
+        elif name == "letovi" and "price_eur" in entry and "price_eur" in old:
+            before, after = old["price_eur"], entry["price_eur"]
+            if after >= before:
+                continue
+            label = f"Pad cijene {before:g} € → {after:g} € ({(before-after)/before:.0%})"
         elif old["status"] != entry["status"]:
             label = old["status"] + " → " + entry["status"]
         else:

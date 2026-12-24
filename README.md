@@ -11,9 +11,17 @@
 | [Promet](data/promet.json) | [Grad Zagreb, zatvaranja prometnica](https://data.zagreb.hr/hr/dataset/prometnice), početak, očekivani kraj i lokacija | Svakih 30 minuta |
 | [Carinske prodaje](data/carina.json) | [Carinska uprava](https://carina.gov.hr/pristup-informacijama/nabava-prodaje-i-oglasi/javna-prodaja/2735), PCU Zagreb, Rijeka, Osijek i Split te usmene javne dražbe | Svakih 6 sati |
 
+## Povratne karte
+
+Za iznose u eurima dodaj [Actions secret](https://github.com/mmatokovic/hr-monitor/settings/secrets/actions/new) `TRAVELPAYOUTS_TOKEN` iz [Travelpayouts profila](https://app.travelpayouts.com/). Na platformi poveži program Aviasales. Zatim odaberi **Run workflow → letovi** ili pričekaj sljedeću provjeru. Ključ se šalje samo API-ju u zaglavlju. Bez ključa ostaju dostupni RSS izvori.
+
+- [Aviasales Data API](https://support.travelpayouts.com/hc/en-us/articles/203956163-Aviasales-Data-API) daje okvirne cijene iz ranijih pretraga. Pokrivenost ovisi o tržištu i prometu na ruti. Za polaske iz ZAG, ZAD i SPU tražimo povratne karte bez presjedanja u oba smjera, do 60 € i 2–7 noći. Polazak mora biti od sutra do šest mjeseci unaprijed. Pragovi su u odjeljku `letovi.fares`.
+- Za isti par aerodroma i datume spremamo najnižu pronađenu cijenu. Usporedba s prethodnom snimkom prijavljuje nove ponude i padove cijena. Poveznica otvara pretragu za jednu osobu. Prije kupnje provjeri konačnu cijenu i dostupnost.
+- Kad izvor nije dostupan, monitor zapisuje upozorenje u Actions i zadržava zadnje poznate ponude tog izvora. Ostali izvori i dalje rade. Datum uz ponudu Aviasalesa je datum polaska. Pragovi za aviokarte ne primjenjuju se na objave s portala.
+
 ## Kako čitati podatke
 
-- Letovi su objavljene ponude iz RSS naslova. Prepoznavanje polazišta i paketa sa smještajem ovisi o naslovu. Datum označava objavu. Provjeri cijenu, putnike, prtljagu i dostupnost na izvoru.
+- Dodatne putne ponude preuzimaju se iz RSS naslova. Prepoznavanje polazišta i paketa sa smještajem ovisi o naslovu. Datum označava objavu. Provjeri cijenu, putnike, prtljagu i dostupnost na izvoru.
 - Poticaji obuhvaćaju dva izvora. HZZ prikazuje mjere i kad prijave nisu otvorene. Kod Fonda datum označava otvaranje. Za prodaje provjeri krajnji rok i uvjete u službenom pozivu.
 - Zatvaranja su snimke dostupnih podataka u lokalnom vremenu. Nestanak s popisa nije potvrda prohodnosti. Izvor je Grad Zagreb, [Otvorena dozvola](https://data.gov.hr/otvorena-dozvola). Koordinate vode na OpenStreetMap.
 - Početna snimka ne šalje obavijesti. Sljedeće provjere prijavljuju nove i izmijenjene zapise te uklanjanje prometnih ograničenja s popisa. Povratak prethodno uklonjene objave može proizvesti novu obavijest. Brojevi na sučelju označavaju zapise u izvoru. Vrijeme zadnje promjene ne mijenja se kad nema razlika.

@@ -2,6 +2,7 @@
 
 import json
 import logging
+import os
 import re
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
@@ -10,6 +11,7 @@ from xml.etree import ElementTree
 
 from ..core.http import request
 from ..core.items import ZONE, clean, item
+from . import fares
 
 LOG = logging.getLogger(__name__)
 FEEDS = {
@@ -80,7 +82,7 @@ def offer(title, url, published, source, origins):
 class FeedError(RuntimeError):
     def __init__(self, source):
         self.source = source
-        super().__init__(f"{source}: RSS and WordPress unavailable")
+        super().__init__(f"{source}: source unavailable")
 
 
 def read_source(source, url, config):
@@ -102,19 +104,39 @@ def collect(config, previous=None):
     """Keep the last known rows of a failed feed without suppressing the other."""
     failed = []
     current = []
+    successful = 0
+    token = os.environ.get("TRAVELPAYOUTS_TOKEN", "").strip()
+    if token:
+        today = datetime.now(ZONE).date()
+        for city in config["origins"]:
+            code = fares.AIRPORTS[city]
+            try:
+                offers = fares.search(code, today, config["fares"], token)
+                current.extend(offers)
+                successful += 1
+                LOG.info("Aviasales %s: %d matching fares", code, len(offers))
+            except (RuntimeError, ValueError, KeyError, TypeError, AttributeError) as exc:
+                failed.append(FeedError(f"Aviasales {code}"))
+                LOG.warning("Aviasales %s unavailable (%s)", code, type(exc).__name__)
+                current.extend(
+                    i for i in (previous or [])
+                    if i["id"].startswith(f"fare:{code}:") and i["date"] > today.isoformat()
+                )
+    else:
+        LOG.info("Aviasales disabled: no token configured. Checking public feeds.")
+    current.sort(key=lambda i: i["price_eur"])
     for source, url in FEEDS.items():
         try:
             current.extend(read_source(source, url, config))
+            successful += 1
         except FeedError as exc:
             cached = [i for i in (previous or []) if i["source"] == source]
-            if previous is None:
-                raise
             failed.append(exc)
             LOG.warning("%s: keeping %d cached records", source, len(cached))
             current.extend(cached)
-    if len(failed) == len(FEEDS):
-        raise FeedError(", ".join(FEEDS)) from failed[-1]
+    if not successful:
+        raise FeedError(", ".join(e.source for e in failed)) from failed[-1]
     if failed:
         for exc in failed:
-            print(f"::warning::{exc}. Showing last known offers for this source.")
+            print(f"::warning::{exc}. Keeping any previous offers for this source.")
     yield from current

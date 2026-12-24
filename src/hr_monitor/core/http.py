@@ -11,14 +11,14 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 MAX_BYTES = 8_000_000
 
 
-class NoPostRedirect(HTTPRedirectHandler):
+class SafeRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, *args):
-        if req.get_method() == "POST":
+        if req.get_method() == "POST" or req.has_header("X-access-token"):
             return None
         return super().redirect_request(req, *args)
 
 
-CLIENT = build_opener(NoPostRedirect)
+CLIENT = build_opener(SafeRedirect)
 
 
 def delay(header, attempt):
