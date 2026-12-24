@@ -1,6 +1,6 @@
 {
   "name": "Carinske prodaje",
-  "changed": "2026-12-24T10:19:57+01:00",
+  "changed": "2026-12-24T17:11:07+01:00",
   "items": [
     {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-17-28-12-2028/21064",
@@ -201,15 +201,6 @@
       "detail": ""
     },
     {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-ventilator-za-maglicu-i-i-phone-16-16-24-12-2026/21056",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za IV. javnu prodaju za robu PCU Split: ventilator za maglicu i I-Phone 16, 16. – 24. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-ventilator-za-maglicu-i-i-phone-16-16-24-12-2026/21056",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-skenderbeu-22-31-12-2026/21117",
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za IV. javnu prodaju za robu PCU Split: Skenderbeu; 22. - 31. 12. 2026.",
@@ -223,15 +214,6 @@
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za IV. javnu prodaju za robu PCU Split: razno; 24. 12. 2026. - 05. 01. 2026.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-razno-24-12-2026-05-01-2026/21141",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-radne-rukavice-i-skalpeli-16-24-12-2026/21053",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za IV. javnu prodaju za robu PCU Split: radne rukavice i skalpeli; 16. - 24. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-radne-rukavice-i-skalpeli-16-24-12-2026/21053",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -430,15 +412,6 @@
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za I. javnu prodaju za robu PCU Split: aluminijski nosači solarnih panela; 17. - 28. 12. 2026.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-i-javnu-prodaju-za-robu-pcu-split-aluminijski-nosaci-solarnih-panela-17-28-12-2026/21066",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-i-javnu-prodaju-za-robu-pcu-split-aluminijske-lajsne-16-24-12-2026/21058",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za I. javnu prodaju za robu PCU Split: aluminijske lajsne; 16. - 24. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-i-javnu-prodaju-za-robu-pcu-split-aluminijske-lajsne-16-24-12-2026/21058",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
