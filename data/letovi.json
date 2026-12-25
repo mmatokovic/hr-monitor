@@ -1,7 +1,25 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-24T17:10:54+01:00",
+  "changed": "2026-12-25T19:54:09+01:00",
   "items": [
+    {
+      "id": "https://putujmojeftino.com/malta-6-dana-od-9-do-14-4-let-iz-zagreba-i-hotel-za-obitelj-samo-189-eura/",
+      "source": "Putujmo jeftino",
+      "title": "Malta 6 dana od 9. do 14.4 – let iz Zagreba i hotel za obitelj samo 189 eura",
+      "url": "https://putujmojeftino.com/malta-6-dana-od-9-do-14-4-let-iz-zagreba-i-hotel-za-obitelj-samo-189-eura/",
+      "status": "Paket sa smještajem",
+      "date": "2026-12-25",
+      "detail": "Polazak: Zagreb"
+    },
+    {
+      "id": "https://putujmojeftino.com/malta-5-dana-za-obitelj-krajem-ozujka-hotel-let-iz-zagreba-za-139-eura/",
+      "source": "Putujmo jeftino",
+      "title": "Malta 5 dana za obitelj krajem ožujka – hotel + let iz Zagreba za 139 eura",
+      "url": "https://putujmojeftino.com/malta-5-dana-za-obitelj-krajem-ozujka-hotel-let-iz-zagreba-za-139-eura/",
+      "status": "Paket sa smještajem",
+      "date": "2026-12-25",
+      "detail": "Polazak: Zagreb"
+    },
     {
       "id": "https://putujmojeftino.com/sicilija-4-dana-u-svibnju-avionom-iz-zagreba-hotel-sa-bazenom-za-260-e/",
       "source": "Putujmo jeftino",
@@ -79,15 +97,6 @@
       "source": "Putujmo jeftino",
       "title": "All inclusive Cipar 4 dana u svibnju avionom iz Zagreba",
       "url": "https://putujmojeftino.com/all-inclusive-cipar-4-dana-u-svibnju-avionom-iz-zagreba/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-20",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putoholicari.net.hr/malta-iz-zagreba-top-cijene-2-134298/",
-      "source": "Putoholičari",
-      "title": "Malta iz Zagreba – Povratne aviokarte + 4 noćenja u hotelu već od 95€",
-      "url": "https://putoholicari.net.hr/malta-iz-zagreba-top-cijene-2-134298/",
       "status": "Paket sa smještajem",
       "date": "2026-12-20",
       "detail": "Polazak: Zagreb"
