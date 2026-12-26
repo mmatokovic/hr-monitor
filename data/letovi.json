@@ -1,7 +1,16 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-25T19:54:09+01:00",
+  "changed": "2026-12-26T16:01:56+01:00",
   "items": [
+    {
+      "id": "https://putoholicari.net.hr/croatia-airlines-zagreb-atena-istanbul-aviokarte-134387/",
+      "source": "Putoholičari",
+      "title": "Croatia Airlines uvodi direktne letove iz Zagreba za Atenu i Istanbul – provjerili smo cijene aviokarata",
+      "url": "https://putoholicari.net.hr/croatia-airlines-zagreb-atena-istanbul-aviokarte-134387/",
+      "status": "Ponuda leta",
+      "date": "2026-12-26",
+      "detail": "Polazak: Zagreb"
+    },
     {
       "id": "https://putujmojeftino.com/malta-6-dana-od-9-do-14-4-let-iz-zagreba-i-hotel-za-obitelj-samo-189-eura/",
       "source": "Putujmo jeftino",
