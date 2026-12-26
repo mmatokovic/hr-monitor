@@ -1,6 +1,6 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-25T00:00:44+01:00",
+  "changed": "2026-12-26T19:55:01+01:00",
   "items": [
     {
       "id": "siterice:38928",
@@ -69,18 +69,6 @@
       "url": "https://www.emajstor.hr/imenik/montaza_namjestaja#projectsContainer:~:text=Monta%C5%BEa%20IKEA%20kuhinje%20s%20aparati",
       "status": "Montaža namještaja",
       "date": "2026-12-22",
-      "detail": "Zagreb · Za dogovor · Zahtjevnije · Popis projekata",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Zahtjevnije"
-    },
-    {
-      "id": "brzi_popravci:ce2f86f2b3f5806bd2fe",
-      "source": "eMajstor",
-      "title": "Montaža tuš vrata",
-      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Monta%C5%BEa%20tu%C5%A1%20vrata",
-      "status": "Sitni popravci",
-      "date": "2026-12-21",
       "detail": "Zagreb · Za dogovor · Zahtjevnije · Popis projekata",
       "window": "Za dogovor",
       "hourly_eur": null,
