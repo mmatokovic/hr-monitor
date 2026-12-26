@@ -1,7 +1,34 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-26T16:01:56+01:00",
+  "changed": "2026-12-26T21:15:06+01:00",
   "items": [
+    {
+      "id": "https://putujmojeftino.com/malta-4-dana-za-vikend-let-iz-zg-i-hotel-za-samo-92-eura/",
+      "source": "Putujmo jeftino",
+      "title": "Malta 4 dana za vikend, let iz ZG i hotel za samo 92 eura",
+      "url": "https://putujmojeftino.com/malta-4-dana-za-vikend-let-iz-zg-i-hotel-za-samo-92-eura/",
+      "status": "Paket sa smještajem",
+      "date": "2026-12-26",
+      "detail": "Polazak: Zagreb"
+    },
+    {
+      "id": "https://putujmojeftino.com/malta-4-dana-za-novogodisnje-praznike-let-iz-zg-i-hotel-za-230-eura/",
+      "source": "Putujmo jeftino",
+      "title": "Malta 4 dana za novogodišnje praznike – let iz ZG i hotel za 230 eura",
+      "url": "https://putujmojeftino.com/malta-4-dana-za-novogodisnje-praznike-let-iz-zg-i-hotel-za-230-eura/",
+      "status": "Paket sa smještajem",
+      "date": "2026-12-26",
+      "detail": "Polazak: Zagreb"
+    },
+    {
+      "id": "https://putujmojeftino.com/akcija-nova-godina-na-malti-let-iz-zagreba-i-najbolji-spa-i-wellness-hotel-jeftino/",
+      "source": "Putujmo jeftino",
+      "title": "AKCIJA – Nova godina na Malti – let iz Zagreba i najbolji spa i wellness hotel – jeftino",
+      "url": "https://putujmojeftino.com/akcija-nova-godina-na-malti-let-iz-zagreba-i-najbolji-spa-i-wellness-hotel-jeftino/",
+      "status": "Paket sa smještajem",
+      "date": "2026-12-26",
+      "detail": "Polazak: Zagreb"
+    },
     {
       "id": "https://putoholicari.net.hr/croatia-airlines-zagreb-atena-istanbul-aviokarte-134387/",
       "source": "Putoholičari",
@@ -117,33 +144,6 @@
       "url": "https://putujmojeftino.com/malta-4-dana-od-11-do-14-1-let-iz-zg-hotel-i-spa-za-110-eura/",
       "status": "Paket sa smještajem",
       "date": "2026-12-19",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/marakes-7-dana-za-valentinovo-avionom-iz-zagreba/",
-      "source": "Putujmo jeftino",
-      "title": "Marakeš 7 dana za Valentinovo avionom iz Zagreba",
-      "url": "https://putujmojeftino.com/marakes-7-dana-za-valentinovo-avionom-iz-zagreba/",
-      "status": "Ponuda leta",
-      "date": "2026-12-18",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/marakes-7-dana-u-proljece-avionom-iz-zagreba-za-499-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Marakeš 7 dana u proljeće avionom iz Zagreba za 499 eura",
-      "url": "https://putujmojeftino.com/marakes-7-dana-u-proljece-avionom-iz-zagreba-za-499-eura/",
-      "status": "Ponuda leta",
-      "date": "2026-12-18",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/all-inclusive-tenerife-8-dana-avionom-iz-zagreba-u-ozujku/",
-      "source": "Putujmo jeftino",
-      "title": "All inclusive Tenerife 8 dana avionom iz Zagreba u ožujku",
-      "url": "https://putujmojeftino.com/all-inclusive-tenerife-8-dana-avionom-iz-zagreba-u-ozujku/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-18",
       "detail": "Polazak: Zagreb"
     }
   ]
