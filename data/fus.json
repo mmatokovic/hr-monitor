@@ -1,6 +1,6 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-26T19:55:01+01:00",
+  "changed": "2026-12-27T19:54:51+01:00",
   "items": [
     {
       "id": "siterice:38928",
@@ -46,18 +46,6 @@
       "status": "Popravak namještaja",
       "date": "2026-12-21",
       "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Provjeri opseg"
-    },
-    {
-      "id": "siterice:38820",
-      "source": "Siterice",
-      "title": "Čišćenje stana",
-      "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/38820",
-      "status": "Čišćenje",
-      "date": "2026-12-20",
-      "detail": "Zagreb · Za dogovor · Provjeri opseg · Ponavlja se · Prijava za kontakt",
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
