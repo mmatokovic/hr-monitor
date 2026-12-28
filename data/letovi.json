@@ -1,7 +1,16 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-27T16:30:05+01:00",
+  "changed": "2026-12-28T23:14:07+01:00",
   "items": [
+    {
+      "id": "https://putujmojeftino.com/napulj-5-dana-iz-zagreba-za-praznik-rada-let-i-hotel-samo-300-eura/",
+      "source": "Putujmo jeftino",
+      "title": "Napulj 5 dana iz Zagreba za praznik rada – let i hotel samo 300 eura",
+      "url": "https://putujmojeftino.com/napulj-5-dana-iz-zagreba-za-praznik-rada-let-i-hotel-samo-300-eura/",
+      "status": "Paket sa smještajem",
+      "date": "2026-12-28",
+      "detail": "Polazak: Zagreb"
+    },
     {
       "id": "https://putujmojeftino.com/malta-4-dana-za-vikend-let-iz-zg-i-hotel-za-samo-92-eura/",
       "source": "Putujmo jeftino",
