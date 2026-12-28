@@ -1,7 +1,19 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-27T19:54:51+01:00",
+  "changed": "2026-12-28T07:48:21+01:00",
   "items": [
+    {
+      "id": "pravi:/popravak-vrata-na-namjestaju",
+      "source": "PraviMajstor",
+      "title": "Popravak vrata na namjestaju",
+      "url": "https://pravimajstor.hr/popravak-vrata-na-namjestaju",
+      "status": "Namještaj i montaža",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
+    },
     {
       "id": "siterice:38928",
       "source": "Siterice",
