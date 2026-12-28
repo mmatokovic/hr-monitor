@@ -1,7 +1,19 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-28T07:48:21+01:00",
+  "changed": "2026-12-28T20:09:55+01:00",
   "items": [
+    {
+      "id": "servis_za_ciscenje:661e659b53630829692f",
+      "source": "eMajstor",
+      "title": "Čišćenje ureda ili lokala",
+      "url": "https://www.emajstor.hr/imenik/servis_za_ciscenje#projectsContainer",
+      "status": "Čišćenje",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · 260 m2 · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
+    },
     {
       "id": "pravi:/popravak-vrata-na-namjestaju",
       "source": "PraviMajstor",
@@ -10,6 +22,66 @@
       "status": "Namještaj i montaža",
       "date": "2026-12-28",
       "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
+    },
+    {
+      "id": "pravi:/popravak-ulaznog-zvona",
+      "source": "PraviMajstor",
+      "title": "Popravak ulaznog zvona",
+      "url": "https://pravimajstor.hr/popravak-ulaznog-zvona",
+      "status": "Sitni popravci",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
+    },
+    {
+      "id": "brzi_popravci:ab4629e61ea13795a586",
+      "source": "eMajstor",
+      "title": "Montaža nape u kuhinji te mont...",
+      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Monta%C5%BEa%20nape%20u%20kuhinji%20te%20mont",
+      "status": "Sitni popravci",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
+    },
+    {
+      "id": "brzi_popravci:475150c0277672fa4349",
+      "source": "eMajstor",
+      "title": "Montaža ogledala sa svjetlom",
+      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Monta%C5%BEa%20ogledala%20sa%20svjetlom",
+      "status": "Sitni popravci",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
+    },
+    {
+      "id": "brzi_popravci:362755e790176af9a882",
+      "source": "eMajstor",
+      "title": "Bušenje rupa u zidu i postavlj...",
+      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Bu%C5%A1enje%20rupa%20u%20zidu%20i%20postavlj",
+      "status": "Sitni popravci",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
+    },
+    {
+      "id": "brzi_popravci:252583e6b46bbcb371d6",
+      "source": "eMajstor",
+      "title": "Popravak perilice rublja",
+      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Popravak%20perilice%20rublja",
+      "status": "Sitni popravci",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
@@ -61,6 +133,30 @@
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
+    },
+    {
+      "id": "pravi:/montaza-vrata-na-ugradbenom-hladnjaku",
+      "source": "PraviMajstor",
+      "title": "Montaza vrata na ugradbenom hladnjaku",
+      "url": "https://pravimajstor.hr/montaza-vrata-na-ugradbenom-hladnjaku",
+      "status": "Sitni popravci",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Zahtjevnije · Prijava za kontakt",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Zahtjevnije"
+    },
+    {
+      "id": "montaza_namjestaja:2d8c104011401d862553",
+      "source": "eMajstor",
+      "title": "Montaža IKEA kuhinje i ormara",
+      "url": "https://www.emajstor.hr/imenik/montaza_namjestaja#projectsContainer:~:text=Monta%C5%BEa%20IKEA%20kuhinje%20i%20ormara",
+      "status": "Montaža namještaja",
+      "date": "2026-12-28",
+      "detail": "Zagreb · Za dogovor · Zahtjevnije · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Zahtjevnije"
     },
     {
       "id": "montaza_namjestaja:f07e2ff939d986387d6d",
