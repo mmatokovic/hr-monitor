@@ -1,6 +1,6 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-28T20:09:55+01:00",
+  "changed": "2026-12-29T04:01:36+01:00",
   "items": [
     {
       "id": "servis_za_ciscenje:661e659b53630829692f",
@@ -106,30 +106,6 @@
       "status": "Čišćenje",
       "date": "2026-12-22",
       "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Provjeri opseg"
-    },
-    {
-      "id": "manje_popravke_namjestaja:b6fe4ebf89fedbaacb8b",
-      "source": "eMajstor",
-      "title": "Popravak kutne garniture",
-      "url": "https://www.emajstor.hr/imenik/manje_popravke_namjestaja#projectsContainer:~:text=Popravak%20kutne%20garniture",
-      "status": "Popravak namještaja",
-      "date": "2026-12-21",
-      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Provjeri opseg"
-    },
-    {
-      "id": "manje_popravke_namjestaja:158a00031c75613d8205",
-      "source": "eMajstor",
-      "title": "Popravak kuhinjskog elementa i...",
-      "url": "https://www.emajstor.hr/imenik/manje_popravke_namjestaja#projectsContainer:~:text=Popravak%20kuhinjskog%20elementa%20i",
-      "status": "Popravak namještaja",
-      "date": "2026-12-21",
-      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
