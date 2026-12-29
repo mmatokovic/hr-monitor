@@ -1,6 +1,6 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-29T13:41:49+01:00",
+  "changed": "2026-12-29T22:15:33+01:00",
   "items": [
     {
       "id": "servis_za_ciscenje:ea048f64997d41190ae5",
@@ -13,6 +13,18 @@
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Vjerojatno lakše"
+    },
+    {
+      "id": "siterice:39218",
+      "source": "Siterice",
+      "title": "Čišćenje stana",
+      "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/39218",
+      "status": "Čišćenje",
+      "date": "2026-12-29",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
     },
     {
       "id": "brzi_popravci:ff341cfa6455bfd1ad45",
@@ -105,18 +117,6 @@
       "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/38928",
       "status": "Čišćenje",
       "date": "2026-12-23",
-      "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Provjeri opseg"
-    },
-    {
-      "id": "siterice:38909",
-      "source": "Siterice",
-      "title": "Čišćenje stana",
-      "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/38909",
-      "status": "Čišćenje",
-      "date": "2026-12-22",
       "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
       "window": "Za dogovor",
       "hourly_eur": null,
