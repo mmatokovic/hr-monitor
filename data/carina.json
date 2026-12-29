@@ -1,12 +1,48 @@
 {
   "name": "Carinske prodaje",
-  "changed": "2026-12-28T23:14:19+01:00",
+  "changed": "2026-12-29T08:31:05+01:00",
   "items": [
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xviii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-29-12-2026-8-1-2027/21156",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za XVIII. javnu prodaju za robu PCU Split: naočale za plivanje, 29. 12. 2026. – 8. 1. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xviii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-29-12-2026-8-1-2027/21156",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
     {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvii-javnu-prodaju-za-robu-pcu-split-pocincani-dijelovi-za-oluke-28-12-2026-07-01-2027/21149",
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za XVII. javnu prodaju za robu PCU Split: pocinčani dijelovi za oluke; 28. 12. 2026. - 07. 01. 2027.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvii-javnu-prodaju-za-robu-pcu-split-pocincani-dijelovi-za-oluke-28-12-2026-07-01-2027/21149",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-split-motorno-ulje-premaz-filteri-kocnice-diskovi-kvacilo-29-12-2026-08-01-2027/21157",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za XI. javnu prodaju za robu PCU Split: motorno ulje, premaz, filteri, kočnice, diskovi, kvačilo; 29. 12. 2026. - 08. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-split-motorno-ulje-premaz-filteri-kocnice-diskovi-kvacilo-29-12-2026-08-01-2027/21157",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-osijek-rabljeno-uljno-korito-motora-za-kamion-29-12-2026-11-01-2027/21165",
+      "source": "PCU Osijek",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za XI. javnu prodaju, za robu PCU Osijek: rabljeno uljno korito motora za kamion; 29. 12. 2026. - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-osijek-rabljeno-uljno-korito-motora-za-kamion-29-12-2026-11-01-2027/21165",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-osijek-rabljeni-kompresor-zraka-za-kamion-volvo-29-12-2026-11-01-2027/21164",
+      "source": "PCU Osijek",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za XI. javnu prodaju, za robu PCU Osijek: rabljeni kompresor zraka za kamion VOLVO, 29. 12. 2026, - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-osijek-rabljeni-kompresor-zraka-za-kamion-volvo-29-12-2026-11-01-2027/21164",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -39,10 +75,28 @@
       "detail": ""
     },
     {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-pneumatska-membranska-pumpa-29-12-2026-08-01-2027/21155",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju za robu PCU Split: pneumatska membranska pumpa; 29. 12. 2026. - 08. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-pneumatska-membranska-pumpa-29-12-2026-08-01-2027/21155",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-oprema-za-bicikle-set-makita-22-31-12-2026/21123",
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju za robu PCU Split: oprema za bicikle, set Makita; 22. - 31. 12. 2026.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-oprema-za-bicikle-set-makita-22-31-12-2026/21123",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-drustvena-igra-uno-29-12-2026-08-01-2027/21152",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju za robu PCU Split: društvena igra UNO; 29. 12. 2026. - 08. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-drustvena-igra-uno-29-12-2026-08-01-2027/21152",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -88,6 +142,15 @@
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za IX. javnu prodaju za robu PCU Split: rogovi jelena: 28. 12. 2026. - 07. 01. 2027.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-ix-javnu-prodaju-za-robu-pcu-split-rogovi-jelena-28-12-2026-07-01-2027/21148",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-umjetnicke-slike-29-12-2026-08-01-2027/21153",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za IV. javnu prodaju za robu PCU Split: umjetničke slike; 29. 12. 2026. - 08. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-umjetnicke-slike-29-12-2026-08-01-2027/21153",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -264,6 +327,15 @@
       "detail": ""
     },
     {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-ii-javnu-prodaju-za-robu-pcu-split-aluminijski-nosaci-solarnih-panela-29-12-2026-08-01-2027/21154",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za II. javnu prodaju za robu PCU Split: aluminijski nosači solarnih panela; 29. 12. 2026. - 08. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-ii-javnu-prodaju-za-robu-pcu-split-aluminijski-nosaci-solarnih-panela-29-12-2026-08-01-2027/21154",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-ii-javnu-prodaju-za-robu-pcu-split-aluminijske-lajsne-28-12-2026-07-01-2027/21150",
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za II. javnu prodaju za robu PCU Split: aluminijske lajsne; 28. 12. 2026. - 07. 01. 2027.",
@@ -340,15 +412,6 @@
       "source": "PCU Zagreb",
       "title": "I. Javni poziv za prikupljanje pisanih ponuda za vozilo PCU Zagreb; Renault Megane; 28. 12. 2026. - 08. 01. 2027.",
       "url": "https://carina.gov.hr/i-javni-poziv-za-prikupljanje-pisanih-ponuda-za-vozilo-pcu-zagreb-renault-megane-28-12-2026-08-01-2027/21162",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
-      "id": "https://carina.gov.hr/i-javni-poziv-za-prikupljanje-pisanih-ponuda-za-robu-iz-pcu-rijeka-teretno-motorno-i-prikljucno-vozilo-i-ambalaza-17-28-12-2026/21085",
-      "source": "PCU Rijeka",
-      "title": "I. javni poziv za prikupljanje pisanih ponuda za robu iz PCU Rijeka; teretno motorno i priključno vozilo i ambalaža: 17. - 28. 12. 2026.",
-      "url": "https://carina.gov.hr/i-javni-poziv-za-prikupljanje-pisanih-ponuda-za-robu-iz-pcu-rijeka-teretno-motorno-i-prikljucno-vozilo-i-ambalaza-17-28-12-2026/21085",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
