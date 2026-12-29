@@ -1,6 +1,6 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-28T23:14:07+01:00",
+  "changed": "2026-12-29T13:54:31+01:00",
   "items": [
     {
       "id": "https://putujmojeftino.com/napulj-5-dana-iz-zagreba-za-praznik-rada-let-i-hotel-samo-300-eura/",
@@ -117,33 +117,6 @@
       "url": "https://putujmojeftino.com/malta-3-dana-za-bozic-avionom-iz-zagreba-za-230-eura/",
       "status": "Ponuda leta",
       "date": "2026-12-22",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/istanbul-4-dana-za-novogodisnje-praznike-avionom-iz-zagreba-2/",
-      "source": "Putujmo jeftino",
-      "title": "Istanbul 4 dana za novogodišnje praznike avionom iz Zagreba",
-      "url": "https://putujmojeftino.com/istanbul-4-dana-za-novogodisnje-praznike-avionom-iz-zagreba-2/",
-      "status": "Ponuda leta",
-      "date": "2026-12-21",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/indonezija-7-dana-iz-zagreba-otok-bali-hotel-i-let-samo-1099-e/",
-      "source": "Putujmo jeftino",
-      "title": "Indonezija 7 dana iz Zagreba – otok Bali hotel i let samo 1099 €",
-      "url": "https://putujmojeftino.com/indonezija-7-dana-iz-zagreba-otok-bali-hotel-i-let-samo-1099-e/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-20",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/all-inclusive-cipar-4-dana-u-svibnju-avionom-iz-zagreba/",
-      "source": "Putujmo jeftino",
-      "title": "All inclusive Cipar 4 dana u svibnju avionom iz Zagreba",
-      "url": "https://putujmojeftino.com/all-inclusive-cipar-4-dana-u-svibnju-avionom-iz-zagreba/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-20",
       "detail": "Polazak: Zagreb"
     }
   ]
