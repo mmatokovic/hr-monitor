@@ -1,15 +1,27 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-29T04:01:36+01:00",
+  "changed": "2026-12-29T13:41:49+01:00",
   "items": [
     {
-      "id": "servis_za_ciscenje:661e659b53630829692f",
+      "id": "servis_za_ciscenje:ea048f64997d41190ae5",
       "source": "eMajstor",
-      "title": "Čišćenje ureda ili lokala",
+      "title": "Čišćenje prostora",
       "url": "https://www.emajstor.hr/imenik/servis_za_ciscenje#projectsContainer",
       "status": "Čišćenje",
-      "date": "2026-12-28",
-      "detail": "Zagreb · Za dogovor · Provjeri opseg · 260 m2 · Popis projekata",
+      "date": "2026-12-29",
+      "detail": "Zagreb · Za dogovor · Vjerojatno lakše · 5 m2 · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Vjerojatno lakše"
+    },
+    {
+      "id": "brzi_popravci:ff341cfa6455bfd1ad45",
+      "source": "eMajstor",
+      "title": "Zamjena daska za wc",
+      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Zamjena%20daska%20za%20wc",
+      "status": "Sitni popravci",
+      "date": "2026-12-29",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
@@ -109,6 +121,18 @@
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
+    },
+    {
+      "id": "pravi:/ciscenje-polukruznog-prozora",
+      "source": "PraviMajstor",
+      "title": "Ciscenje polukruznog prozora",
+      "url": "https://pravimajstor.hr/ciscenje-polukruznog-prozora",
+      "status": "Čišćenje",
+      "date": "2026-12-29",
+      "detail": "Zagreb · Za dogovor · Zahtjevnije · Prijava za kontakt",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Zahtjevnije"
     },
     {
       "id": "pravi:/montaza-vrata-na-ugradbenom-hladnjaku",
