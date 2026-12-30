@@ -1,6 +1,6 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-30T17:21:14+01:00",
+  "changed": "2026-12-30T23:16:17+01:00",
   "items": [
     {
       "id": "https://putujmojeftino.com/otok-cipar-8-dana-letom-iz-zagreba-hotel-za-samo-200-eura/",
@@ -39,39 +39,12 @@
       "detail": "Polazak: Zagreb"
     },
     {
-      "id": "https://putujmojeftino.com/akcija-nova-godina-na-malti-let-iz-zagreba-i-najbolji-spa-i-wellness-hotel-jeftino/",
-      "source": "Putujmo jeftino",
-      "title": "AKCIJA – Nova godina na Malti – let iz Zagreba i najbolji spa i wellness hotel – jeftino",
-      "url": "https://putujmojeftino.com/akcija-nova-godina-na-malti-let-iz-zagreba-i-najbolji-spa-i-wellness-hotel-jeftino/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-26",
-      "detail": "Polazak: Zagreb"
-    },
-    {
       "id": "https://putoholicari.net.hr/croatia-airlines-zagreb-atena-istanbul-aviokarte-134387/",
       "source": "Putoholičari",
       "title": "Croatia Airlines uvodi direktne letove iz Zagreba za Atenu i Istanbul – provjerili smo cijene aviokarata",
       "url": "https://putoholicari.net.hr/croatia-airlines-zagreb-atena-istanbul-aviokarte-134387/",
       "status": "Ponuda leta",
       "date": "2026-12-26",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-6-dana-od-9-do-14-4-let-iz-zagreba-i-hotel-za-obitelj-samo-189-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 6 dana od 9. do 14.4 – let iz Zagreba i hotel za obitelj samo 189 eura",
-      "url": "https://putujmojeftino.com/malta-6-dana-od-9-do-14-4-let-iz-zagreba-i-hotel-za-obitelj-samo-189-eura/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-25",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-5-dana-za-obitelj-krajem-ozujka-hotel-let-iz-zagreba-za-139-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 5 dana za obitelj krajem ožujka – hotel + let iz Zagreba za 139 eura",
-      "url": "https://putujmojeftino.com/malta-5-dana-za-obitelj-krajem-ozujka-hotel-let-iz-zagreba-za-139-eura/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-25",
       "detail": "Polazak: Zagreb"
     }
   ]
