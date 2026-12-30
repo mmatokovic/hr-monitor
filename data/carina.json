@@ -1,6 +1,6 @@
 {
   "name": "Carinske prodaje",
-  "changed": "2026-12-29T21:16:42+01:00",
+  "changed": "2026-12-30T07:58:01+01:00",
   "items": [
     {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xviii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-29-12-2026-8-1-2027/21156",
@@ -34,6 +34,15 @@
       "source": "PCU Osijek",
       "title": "Javni poziv za prikupljanje pisanih ponuda za XVI. javnu prodaju, za robu PCU Osijek: pogonski lanci motora; 29. 12. 2026. - 11. 01. 2027.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xvi-javnu-prodaju-za-robu-pcu-osijek-pogonski-lanci-motora-29-12-2026-11-01-2027/21170",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-split-rabljena-industrijska-i-automobilska-oprema-30-12-2026-11-01-2027/21172",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za XI. javnu prodaju za robu PCU Split: rabljena industrijska i automobilska oprema; 30. 12. 2026. - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xi-javnu-prodaju-za-robu-pcu-split-rabljena-industrijska-i-automobilska-oprema-30-12-2026-11-01-2027/21172",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -79,6 +88,24 @@
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za X. javnu prodaju za robu PCU Split: aluminijska koljena; 22. - 31. 12. 2026.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-x-javnu-prodaju-za-robu-pcu-split-aluminijska-koljena-22-31-12-2026/21120",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-rolete-i-kruzna-pila-30-12-2026-11-1-2027/21180",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju za robu PCU Split: rolete i kružna pila, 30. 12. 2026. – 11. 1. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-rolete-i-kruzna-pila-30-12-2026-11-1-2027/21180",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-rolete-i-kruzna-pila-30-12-2026-11-01-2027/21182",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju za robu PCU Split: rolete i kružna pila; 30. 12. 2026. - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-rolete-i-kruzna-pila-30-12-2026-11-01-2027/21182",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -133,6 +160,15 @@
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za V. javnu prodaju za robu PCU Split: ventilator za maglicu sa sistemom za hlađenje i rabljeni iPhone 16 128 GB; 28.12.2026. - 07.01.2027.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-v-javnu-prodaju-za-robu-pcu-split-ventilator-za-maglicu-sa-sistemom-za-hladjenje-i-rabljeni-iphone-16-128-gb-28-12-2026-07-01-2027/21151",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-v-javnu-prodaju-za-robu-pcu-split-razno-30-12-2026-11-01-2027/21173",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za V. javnu prodaju za robu PCU Split: razno; 30. 12. 2026. - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-v-javnu-prodaju-za-robu-pcu-split-razno-30-12-2026-11-01-2027/21173",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -331,6 +367,15 @@
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za I. javnu prodaju za robu PCU Split: rolete i kružna pila; 20. - 28.10.2026.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-i-javnu-prodaju-za-robu-pcu-split-rolete-i-kruzna-pila-20-28-10-2026/20515",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-i-javnu-prodaju-za-robu-pcu-split-mercedes-c-220-sport-cdi-30-12-2026-11-01-2027/21179",
+      "source": "PCU Split",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za I. javnu prodaju za robu PCU Split: Mercedes C 220 sport CDI; 30. 12. 2026. - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-i-javnu-prodaju-za-robu-pcu-split-mercedes-c-220-sport-cdi-30-12-2026-11-01-2027/21179",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
