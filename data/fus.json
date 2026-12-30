@@ -1,6 +1,6 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-29T22:15:33+01:00",
+  "changed": "2026-12-30T03:44:59+01:00",
   "items": [
     {
       "id": "servis_za_ciscenje:ea048f64997d41190ae5",
@@ -153,18 +153,6 @@
       "url": "https://www.emajstor.hr/imenik/montaza_namjestaja#projectsContainer:~:text=Monta%C5%BEa%20IKEA%20kuhinje%20i%20ormara",
       "status": "Montaža namještaja",
       "date": "2026-12-28",
-      "detail": "Zagreb · Za dogovor · Zahtjevnije · Popis projekata",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Zahtjevnije"
-    },
-    {
-      "id": "montaza_namjestaja:f07e2ff939d986387d6d",
-      "source": "eMajstor",
-      "title": "Montaža IKEA kuhinje s aparati...",
-      "url": "https://www.emajstor.hr/imenik/montaza_namjestaja#projectsContainer:~:text=Monta%C5%BEa%20IKEA%20kuhinje%20s%20aparati",
-      "status": "Montaža namještaja",
-      "date": "2026-12-22",
       "detail": "Zagreb · Za dogovor · Zahtjevnije · Popis projekata",
       "window": "Za dogovor",
       "hourly_eur": null,
