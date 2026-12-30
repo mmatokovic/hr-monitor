@@ -1,7 +1,16 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-29T13:54:31+01:00",
+  "changed": "2026-12-30T17:21:14+01:00",
   "items": [
+    {
+      "id": "https://putujmojeftino.com/otok-cipar-8-dana-letom-iz-zagreba-hotel-za-samo-200-eura/",
+      "source": "Putujmo jeftino",
+      "title": "Otok Cipar 8 dana letom iz Zagreba + hotel za samo 200 eura",
+      "url": "https://putujmojeftino.com/otok-cipar-8-dana-letom-iz-zagreba-hotel-za-samo-200-eura/",
+      "status": "Paket sa smještajem",
+      "date": "2026-12-30",
+      "detail": "Polazak: Zagreb"
+    },
     {
       "id": "https://putujmojeftino.com/napulj-5-dana-iz-zagreba-za-praznik-rada-let-i-hotel-samo-300-eura/",
       "source": "Putujmo jeftino",
@@ -63,60 +72,6 @@
       "url": "https://putujmojeftino.com/malta-5-dana-za-obitelj-krajem-ozujka-hotel-let-iz-zagreba-za-139-eura/",
       "status": "Paket sa smještajem",
       "date": "2026-12-25",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/sicilija-4-dana-u-svibnju-avionom-iz-zagreba-hotel-sa-bazenom-za-260-e/",
-      "source": "Putujmo jeftino",
-      "title": "Sicilija 4 dana u svibnju avionom iz Zagreba + hotel sa bazenom za 260 €",
-      "url": "https://putujmojeftino.com/sicilija-4-dana-u-svibnju-avionom-iz-zagreba-hotel-sa-bazenom-za-260-e/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-23",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-5-dana-za-obitelj-samo-120-eura-u-cijeni-let-iz-zagreba-i-hotel/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 5 dana za obitelj samo 120 eura, u cijeni let iz Zagreba i hotel",
-      "url": "https://putujmojeftino.com/malta-5-dana-za-obitelj-samo-120-eura-u-cijeni-let-iz-zagreba-i-hotel/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-23",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-3-dana-za-obitelj-4-osobe-samo-60-eura-let-iz-zg-hotel/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 3 dana za obitelj 4 osobe samo 60 eura – let iz ZG + hotel",
-      "url": "https://putujmojeftino.com/malta-3-dana-za-obitelj-4-osobe-samo-60-eura-let-iz-zg-hotel/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-23",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-5-dana-od-3-do-7-2-avionom-iz-zagreba-samo-139-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 5 dana od 3. do 7.2 avionom iz Zagreba samo 139 eura",
-      "url": "https://putujmojeftino.com/malta-5-dana-od-3-do-7-2-avionom-iz-zagreba-samo-139-eura/",
-      "status": "Ponuda leta",
-      "date": "2026-12-22",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-5-dana-hotel-i-let-iz-zagreba-samo-110-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 5 dana, hotel i let iz Zagreba samo 110 eura",
-      "url": "https://putujmojeftino.com/malta-5-dana-hotel-i-let-iz-zagreba-samo-110-eura/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-22",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-3-dana-za-bozic-avionom-iz-zagreba-za-230-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 3 dana za Božić avionom iz Zagreba za 230 eura",
-      "url": "https://putujmojeftino.com/malta-3-dana-za-bozic-avionom-iz-zagreba-za-230-eura/",
-      "status": "Ponuda leta",
-      "date": "2026-12-22",
       "detail": "Polazak: Zagreb"
     }
   ]
