@@ -1,7 +1,25 @@
 {
   "name": "Državni poticaji",
-  "changed": "2026-12-24T10:19:50+01:00",
+  "changed": "2026-12-30T20:38:54+01:00",
   "items": [
+    {
+      "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=281",
+      "source": "FZOEU",
+      "title": "Poziv za dodjelu sredstava Nabava putničkih plovila s nultim emisijama za javni obalni linijski pomorski promet (Referentni broj: MF-2026-5-1)",
+      "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=281",
+      "status": "otvoren",
+      "date": "2027-01-25",
+      "detail": ""
+    },
+    {
+      "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=280",
+      "source": "FZOEU",
+      "title": "Poziv za dodjelu sredstava Ulaganje u mjere poboljšanja energetske učinkovitosti zamjenom rashladnih i klimatizacijskih sustava te dizalica topline s visokim potencijalom globalnog zagrijavanja (Referentni broj: MF-2026-4-1)",
+      "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=280",
+      "status": "otvoren",
+      "date": "2027-01-18",
+      "detail": ""
+    },
     {
       "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=279",
       "source": "FZOEU",
@@ -45,15 +63,6 @@
       "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=276",
       "status": "otvoren",
       "date": "2026-10-27",
-      "detail": ""
-    },
-    {
-      "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=274",
-      "source": "FZOEU",
-      "title": "Poziv za dodjelu sredstava Modernizacijskog fonda \"Korištenje obnovljivih izvora energije u sektoru primarne poljoprivredne proizvodnje i prerade poljoprivrednih proizvoda\" Referentni broj: MF-2026-6-1",
-      "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=274",
-      "status": "otvoren",
-      "date": "2026-10-08",
       "detail": ""
     },
     {

@@ -1,7 +1,19 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-30T12:57:11+01:00",
+  "changed": "2026-12-30T20:38:58+01:00",
   "items": [
+    {
+      "id": "brzi_popravci:281178b4f134baf5e40d",
+      "source": "eMajstor",
+      "title": "Manje popravke u stanu",
+      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Manje%20popravke%20u%20stanu",
+      "status": "Sitni popravci",
+      "date": "2026-12-30",
+      "detail": "Zagreb · Za dogovor · Vjerojatno lakše · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Vjerojatno lakše"
+    },
     {
       "id": "servis_za_ciscenje:ea048f64997d41190ae5",
       "source": "eMajstor",
@@ -15,12 +27,12 @@
       "effort": "Vjerojatno lakše"
     },
     {
-      "id": "siterice:39218",
-      "source": "Siterice",
-      "title": "Čišćenje stana",
-      "url": "https://www.siterice.hr/za-siterice/ponude-za-posao/39218",
-      "status": "Čišćenje",
-      "date": "2026-12-29",
+      "id": "pravi:/zamjena-gumice-i-popravak-vodokotlica",
+      "source": "PraviMajstor",
+      "title": "Zamjena gumice i popravak vodokotlica",
+      "url": "https://pravimajstor.hr/zamjena-gumice-i-popravak-vodokotlica",
+      "status": "Sitni popravci",
+      "date": "2026-12-30",
       "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
       "window": "Za dogovor",
       "hourly_eur": null,
