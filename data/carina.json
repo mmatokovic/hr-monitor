@@ -1,7 +1,16 @@
 {
   "name": "Carinske prodaje",
-  "changed": "2026-12-31T07:59:50+01:00",
+  "changed": "2026-12-31T21:03:21+01:00",
   "items": [
+    {
+      "id": "https://carina.gov.hr/pristup-informacijama/nabava-prodaje-i-oglasi/javna-prodaja/javni-poziv-za-prikupljanje-pisanih-ponuda-pcu-osijek/obavijest-o-provedenoj-ii-javnoj-prodaji-u-pcu-osijek-23-12-2026/21209",
+      "source": "PCU Osijek",
+      "title": "Obavijest o provedenoj II. javnoj prodaji u PCU Osijek 23. 12. 2026.",
+      "url": "https://carina.gov.hr/pristup-informacijama/nabava-prodaje-i-oglasi/javna-prodaja/javni-poziv-za-prikupljanje-pisanih-ponuda-pcu-osijek/obavijest-o-provedenoj-ii-javnoj-prodaji-u-pcu-osijek-23-12-2026/21209",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
     {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-xviii-javnu-prodaju-za-robu-pcu-split-naocale-za-plivanje-29-12-2026-8-1-2027/21156",
       "source": "PCU Split",
@@ -75,24 +84,6 @@
       "detail": ""
     },
     {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-x-javnu-prodaju-za-robu-pcu-split-oprema-i-dekor-za-dom-22-31-12-2026/21115",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za X. javnu prodaju za robu PCU Split: oprema i dekor za dom; 22. - 31. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-x-javnu-prodaju-za-robu-pcu-split-oprema-i-dekor-za-dom-22-31-12-2026/21115",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-x-javnu-prodaju-za-robu-pcu-split-aluminijska-koljena-22-31-12-2026/21120",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za X. javnu prodaju za robu PCU Split: aluminijska koljena; 22. - 31. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-x-javnu-prodaju-za-robu-pcu-split-aluminijska-koljena-22-31-12-2026/21120",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-x-javnu-prodaju-za-robu-pcu-osijek-dron-31-12-2026-11-01-2027/21199",
       "source": "PCU Osijek",
       "title": "Javni poziv za prikupljanje pisanih ponuda za X. javnu prodaju, za robu PCU Osijek: dron; 31. 12. 2026. - 11. 01. 2027.",
@@ -129,15 +120,6 @@
       "detail": ""
     },
     {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-oprema-za-bicikle-set-makita-22-31-12-2026/21123",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju za robu PCU Split: oprema za bicikle, set Makita; 22. - 31. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-oprema-za-bicikle-set-makita-22-31-12-2026/21123",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-split-drustvena-igra-uno-29-12-2026-08-01-2027/21152",
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju za robu PCU Split: društvena igra UNO; 29. 12. 2026. - 08. 01. 2027.",
@@ -147,10 +129,28 @@
       "detail": ""
     },
     {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-osijek-video-oprema-31-12-2026-11-01-2027/21204",
+      "source": "PCU Osijek",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju, za robu PCU Osijek: video oprema; 31. 12. 2026. - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-osijek-video-oprema-31-12-2026-11-01-2027/21204",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
       "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-osijek-razna-roba-31-12-2026-11-01-2027/21202",
       "source": "PCU Osijek",
       "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju, za robu PCU Osijek: razna roba; 31. 12. 2026. - 11. 01. 2027.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-osijek-razna-roba-31-12-2026-11-01-2027/21202",
+      "status": "Javna prodaja",
+      "date": "",
+      "detail": ""
+    },
+    {
+      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-osijek-rabljeni-mjenjac-za-motorno-vozilo-iveco-31-12-2026-11-01-2027/21203",
+      "source": "PCU Osijek",
+      "title": "Javni poziv za prikupljanje pisanih ponuda za VIII. javnu prodaju, za robu PCU Osijek: rabljeni mjenjač za motorno vozilo IVECO, 31. 12. 2026. - 11. 01. 2027.",
+      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-viii-javnu-prodaju-za-robu-pcu-osijek-rabljeni-mjenjac-za-motorno-vozilo-iveco-31-12-2026-11-01-2027/21203",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
@@ -214,15 +214,6 @@
       "source": "PCU Split",
       "title": "Javni poziv za prikupljanje pisanih ponuda za IV. javnu prodaju za robu PCU Split: umjetničke slike; 29. 12. 2026. - 08. 01. 2027.",
       "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-umjetnicke-slike-29-12-2026-08-01-2027/21153",
-      "status": "Javna prodaja",
-      "date": "",
-      "detail": ""
-    },
-    {
-      "id": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-skenderbeu-22-31-12-2026/21117",
-      "source": "PCU Split",
-      "title": "Javni poziv za prikupljanje pisanih ponuda za IV. javnu prodaju za robu PCU Split: Skenderbeu; 22. - 31. 12. 2026.",
-      "url": "https://carina.gov.hr/javni-poziv-za-prikupljanje-pisanih-ponuda-za-iv-javnu-prodaju-za-robu-pcu-split-skenderbeu-22-31-12-2026/21117",
       "status": "Javna prodaja",
       "date": "",
       "detail": ""
