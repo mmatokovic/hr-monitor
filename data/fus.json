@@ -1,6 +1,6 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-31T02:06:30+01:00",
+  "changed": "2026-12-31T10:31:19+01:00",
   "items": [
     {
       "id": "brzi_popravci:281178b4f134baf5e40d",
@@ -25,6 +25,18 @@
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Vjerojatno lakše"
+    },
+    {
+      "id": "montaza_namjestaja:97e8b71d78e8f1b2228c",
+      "source": "eMajstor",
+      "title": "Montaža fotelje",
+      "url": "https://www.emajstor.hr/imenik/montaza_namjestaja#projectsContainer:~:text=Monta%C5%BEa%20fotelje",
+      "status": "Montaža namještaja",
+      "date": "2026-12-31",
+      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
+      "window": "Za dogovor",
+      "hourly_eur": null,
+      "effort": "Provjeri opseg"
     },
     {
       "id": "pravi:/zamjena-gumice-i-popravak-vodokotlica",
