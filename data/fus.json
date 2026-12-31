@@ -1,6 +1,6 @@
 {
   "name": "Fuš u Zagrebu",
-  "changed": "2026-12-30T20:38:58+01:00",
+  "changed": "2026-12-31T02:06:30+01:00",
   "items": [
     {
       "id": "brzi_popravci:281178b4f134baf5e40d",
@@ -34,18 +34,6 @@
       "status": "Sitni popravci",
       "date": "2026-12-30",
       "detail": "Zagreb · Za dogovor · Provjeri opseg · Prijava za kontakt",
-      "window": "Za dogovor",
-      "hourly_eur": null,
-      "effort": "Provjeri opseg"
-    },
-    {
-      "id": "brzi_popravci:ff341cfa6455bfd1ad45",
-      "source": "eMajstor",
-      "title": "Zamjena daska za wc",
-      "url": "https://www.emajstor.hr/imenik/brzi_popravci#projectsContainer:~:text=Zamjena%20daska%20za%20wc",
-      "status": "Sitni popravci",
-      "date": "2026-12-29",
-      "detail": "Zagreb · Za dogovor · Provjeri opseg · Popis projekata",
       "window": "Za dogovor",
       "hourly_eur": null,
       "effort": "Provjeri opseg"
