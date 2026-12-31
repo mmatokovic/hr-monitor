@@ -1,6 +1,6 @@
 {
   "name": "Letovi",
-  "changed": "2026-12-30T23:16:17+01:00",
+  "changed": "2026-12-31T17:36:35+01:00",
   "items": [
     {
       "id": "https://putujmojeftino.com/otok-cipar-8-dana-letom-iz-zagreba-hotel-za-samo-200-eura/",
@@ -18,24 +18,6 @@
       "url": "https://putujmojeftino.com/napulj-5-dana-iz-zagreba-za-praznik-rada-let-i-hotel-samo-300-eura/",
       "status": "Paket sa smještajem",
       "date": "2026-12-28",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-4-dana-za-vikend-let-iz-zg-i-hotel-za-samo-92-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 4 dana za vikend, let iz ZG i hotel za samo 92 eura",
-      "url": "https://putujmojeftino.com/malta-4-dana-za-vikend-let-iz-zg-i-hotel-za-samo-92-eura/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-26",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/malta-4-dana-za-novogodisnje-praznike-let-iz-zg-i-hotel-za-230-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Malta 4 dana za novogodišnje praznike – let iz ZG i hotel za 230 eura",
-      "url": "https://putujmojeftino.com/malta-4-dana-za-novogodisnje-praznike-let-iz-zg-i-hotel-za-230-eura/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-26",
       "detail": "Polazak: Zagreb"
     },
     {
