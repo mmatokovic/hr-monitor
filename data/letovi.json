@@ -1,7 +1,25 @@
 {
   "name": "Letovi",
-  "changed": "2027-01-01T02:29:45+01:00",
+  "changed": "2027-01-01T23:23:00+01:00",
   "items": [
+    {
+      "id": "https://putujmojeftino.com/pariz-4-dana-avionom-iz-zagreba-za-obitelj-3-osobe-hotel-u-centru-sa-doruckom/",
+      "source": "Putujmo jeftino",
+      "title": "Pariz 4 dana avionom iz Zagreba za obitelj 3 osobe + hotel u centru sa doručkom",
+      "url": "https://putujmojeftino.com/pariz-4-dana-avionom-iz-zagreba-za-obitelj-3-osobe-hotel-u-centru-sa-doruckom/",
+      "status": "Paket sa smještajem",
+      "date": "2027-01-01",
+      "detail": "Polazak: Zagreb"
+    },
+    {
+      "id": "https://putujmojeftino.com/malta-3-dana-za-vikend-5-do-7-3-avionom-iz-zagreba-za-4-osobe/",
+      "source": "Putujmo jeftino",
+      "title": "Malta 3 dana za vikend 5. do 7.3 avionom iz Zagreba za 4 osobe",
+      "url": "https://putujmojeftino.com/malta-3-dana-za-vikend-5-do-7-3-avionom-iz-zagreba-za-4-osobe/",
+      "status": "Ponuda leta",
+      "date": "2027-01-01",
+      "detail": "Polazak: Zagreb"
+    },
     {
       "id": "https://putujmojeftino.com/otok-cipar-8-dana-letom-iz-zagreba-hotel-za-samo-200-eura/",
       "source": "Putujmo jeftino",
@@ -9,15 +27,6 @@
       "url": "https://putujmojeftino.com/otok-cipar-8-dana-letom-iz-zagreba-hotel-za-samo-200-eura/",
       "status": "Paket sa smještajem",
       "date": "2026-12-30",
-      "detail": "Polazak: Zagreb"
-    },
-    {
-      "id": "https://putujmojeftino.com/napulj-5-dana-iz-zagreba-za-praznik-rada-let-i-hotel-samo-300-eura/",
-      "source": "Putujmo jeftino",
-      "title": "Napulj 5 dana iz Zagreba za praznik rada – let i hotel samo 300 eura",
-      "url": "https://putujmojeftino.com/napulj-5-dana-iz-zagreba-za-praznik-rada-let-i-hotel-samo-300-eura/",
-      "status": "Paket sa smještajem",
-      "date": "2026-12-28",
       "detail": "Polazak: Zagreb"
     }
   ]
