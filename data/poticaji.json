@@ -1,6 +1,6 @@
 {
   "name": "Državni poticaji",
-  "changed": "2026-12-30T20:38:54+01:00",
+  "changed": "2027-01-01T08:04:29+01:00",
   "items": [
     {
       "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=281",
@@ -270,24 +270,6 @@
       "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=249",
       "status": "zatvoren",
       "date": "2025-02-21",
-      "detail": ""
-    },
-    {
-      "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=248",
-      "source": "FZOEU",
-      "title": "Javni natječaj za poticanje razvoja pametnih i održivih rješenja i usluga (EnU-4/24)",
-      "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=248",
-      "status": "zatvoren",
-      "date": "2024-12-30",
-      "detail": ""
-    },
-    {
-      "id": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=247",
-      "source": "FZOEU",
-      "title": "Javni poziv za odabir obrađivača reciklabilnog komunalnog otpada čiji se tokovi sastoje pretežito od otpadne ambalaže kojeg prikupljaju davatelji javne usluge",
-      "url": "https://www.fzoeu.hr/hr/natjecaj/7539?nid=247",
-      "status": "otvoren",
-      "date": "2024-12-02",
       "detail": ""
     },
     {
